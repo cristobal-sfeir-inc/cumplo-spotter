@@ -25,6 +25,12 @@ basedpyright + docformatter --check). Fails on any violation.
 - `master` is protected: every change needs a **PR + code-owner review** (`@cnsfeir-reviewer`).
   **Never push to `master` directly** — it is rejected. Open a PR.
 
+## Build and deploy
+- Images are built by `cloudbuild.yaml` on every push to `master` and deployed to Cloud Run.
+- No registry key exists anywhere: builds mount a short-lived token as a BuildKit secret.
+- Locally, `make build` uses your own `gcloud` login. For the dev container, export
+  `CUMPLO_PYPI_TOKEN=$(gcloud auth print-access-token)` before opening it.
+
 ## Gotchas
 - `cumplo-common` is the shared domain library consumed by this service. Update it with
   `make update-common` (clears the Poetry cache and re-resolves). Any breaking change in

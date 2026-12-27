@@ -25,7 +25,7 @@ login:
 # Builds the Docker image
 .PHONY: build
 build:
-	@docker compose build cumplo-spotter --build-arg CUMPLO_PYPI_BASE64_KEY=`base64 -i cumplo-pypi-credentials.json`
+	@CUMPLO_PYPI_TOKEN=$$(gcloud auth print-access-token) docker compose build cumplo-spotter
 
 # Starts the Docker container
 .PHONY: start

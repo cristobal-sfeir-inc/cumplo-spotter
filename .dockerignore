@@ -11,7 +11,3 @@
 
 # Include: miscelaneous files
 !entrypoint.sh
-
-# Include: credentials
-!cumplo-spotter-credentials.json
-!cumplo-pypi-credentials.json

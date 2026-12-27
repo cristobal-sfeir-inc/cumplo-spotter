@@ -1,0 +1,47 @@
+# Builds, pushes and deploys the service on every push to master.
+# No stored credentials: the build identity mints a short-lived token to read the private registry.
+steps:
+  - id: Token
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+    entrypoint: bash
+    args: ["-c", "gcloud auth print-access-token > /secrets/cumplo_pypi_token"]
+    volumes: &secrets
+      - name: secrets # Kept outside /workspace so it can never be copied into the image
+        path: /secrets
+
+  - id: Build
+    name: gcr.io/cloud-builders/docker
+    env: ["DOCKER_BUILDKIT=1"]
+    args:
+      - build
+      - --secret=id=cumplo_pypi_token,src=/secrets/cumplo_pypi_token
+      - --tag=${_IMAGE}:$COMMIT_SHA
+      - .
+    volumes: *secrets
+
+  - id: Push
+    name: gcr.io/cloud-builders/docker
+    args: ["push", "${_IMAGE}:$COMMIT_SHA"]
+
+  - id: Deploy
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+    entrypoint: gcloud
+    args:
+      - run
+      - services
+      - update
+      - cumplo-spotter
+      - --region=${_DEPLOY_REGION}
+      - --image=${_IMAGE}:$COMMIT_SHA
+      - --update-labels=managed-by=cloud-build,commit-sha=$COMMIT_SHA,gcb-build-id=$BUILD_ID
+      - --quiet
+
+substitutions:
+  _DEPLOY_REGION: us-central1
+  _IMAGE: us-central1-docker.pkg.dev/${PROJECT_ID}/cloud-run-source-deploy/cumplo-spotter/cumplo-spotter
+
+images: ["${_IMAGE}:$COMMIT_SHA"]
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+  dynamicSubstitutions: true
