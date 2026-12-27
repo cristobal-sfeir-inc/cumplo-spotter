@@ -61,4 +61,5 @@ CMD ["uvicorn", "--reload", "--host", "0.0.0.0", "--port", "8080", "cumplo_spott
 
 # Production container (default target)
 FROM runtime AS production
-CMD ["uvicorn", "--workers", "8", "--host", "0.0.0.0", "--port", "8080", "cumplo_spotter.main:app"]
+# NOTE: A single worker, because the cache of details lives in memory
+CMD ["uvicorn", "--host", "0.0.0.0", "--port", "8080", "cumplo_spotter.main:app"]

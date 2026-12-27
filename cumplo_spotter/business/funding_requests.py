@@ -1,86 +1,70 @@
-"""Business logic for retrieving and filtering funding requests."""
+"""Business logic for ranking and filtering funding requests."""
 
+from collections.abc import Iterable
 from logging import getLogger
 
 from cumplo_common.models import FilterConfiguration, FundingRequest, User
 
-from cumplo_spotter.integrations import cumplo
 from cumplo_spotter.models.filter import (
     CreditTypeFilter,
     DicomFilter,
+    Filter,
     MaximumDurationFilter,
     MinimumAmountFilter,
     MinimumDurationFilter,
     MinimumInvestmentFilter,
     MinimumIRRFilter,
     MinimumMonthlyProfitFilter,
-    MinimumScoreFilter,
     PortfolioFilter,
 )
 
 logger = getLogger(__name__)
 
+FILTERS: tuple[type[Filter], ...] = (
+    MinimumAmountFilter,
+    CreditTypeFilter,
+    MinimumInvestmentFilter,
+    MinimumIRRFilter,
+    MinimumMonthlyProfitFilter,
+    DicomFilter,
+    MinimumDurationFilter,
+    MaximumDurationFilter,
+    PortfolioFilter,
+)
 
-def get_available() -> list[FundingRequest]:
+
+def rank(funding_requests: Iterable[FundingRequest]) -> list[FundingRequest]:
+    """Sort funding requests by monthly profit rate, best first."""
+    return sorted(funding_requests, key=lambda x: x.monthly_profit_rate, reverse=True)
+
+
+def select_promising(funding_requests: Iterable[FundingRequest], user: User) -> list[FundingRequest]:
     """
-    Get a list of available funding requests sorted by monthly profit rate.
-
-    Returns:
-        list[dict]: List of available funding requests
-
-    """
-    funding_requests = cumplo.get_available_funding_requests()
-    funding_requests.sort(key=lambda x: x.monthly_profit_rate, reverse=True)
-    return funding_requests
-
-
-def get_promising(user: User) -> list[FundingRequest]:
-    """
-    Get a list of promising funding requests based on the user's configuration sorted by monthly profit rate.
+    Select the funding requests that match any of the user's filters, best first.
 
     Args:
-        user (User): User to get the configuration from
+        funding_requests (Iterable[FundingRequest]): Funding requests to choose from
+        user (User): User whose filters are applied. Without filters, everything is promising
 
     Returns:
-        list[FundingRequest]: List of promising funding requests
+        list[FundingRequest]: Promising funding requests, without repetitions
 
     """
-    funding_requests = cumplo.get_available_funding_requests()
+    candidates = list(funding_requests)
+    if not user.filters:
+        return rank(candidates)
 
-    promising_requests = set()
-    for configuration in user.filters.values():
-        promising_requests.update(filter_(funding_requests, configuration))
+    promising = {
+        funding_request.id: funding_request
+        for configuration in user.filters.values()
+        for funding_request in _apply(configuration, candidates)
+    }
+    return rank(promising.values())
 
-    return sorted(promising_requests, key=lambda x: x.monthly_profit_rate, reverse=True)
 
-
-def filter_(funding_requests: list[FundingRequest], configuration: FilterConfiguration) -> list[FundingRequest]:
-    """
-    Filter a list of funding requests based on the user's filter.
-
-    Args:
-        funding_requests (list[FundingRequest]): List of funding requests
-        configuration (FilterConfiguration): User's filter
-
-    Returns:
-        list[FundingRequest]: Filtered funding requests
-
-    """
-    filters = [
-        MinimumAmountFilter(configuration),
-        CreditTypeFilter(configuration),
-        MinimumInvestmentFilter(configuration),
-        MinimumScoreFilter(configuration),
-        MinimumIRRFilter(configuration),
-        MinimumMonthlyProfitFilter(configuration),
-        DicomFilter(configuration),
-        MinimumDurationFilter(configuration),
-        MaximumDurationFilter(configuration),
-        PortfolioFilter(configuration),
-    ]
-
-    logger.info(f"Applying {len(filters)} filters to {len(funding_requests)} funding requests")
-    funding_requests = list(filter(lambda x: all(f.apply(x) for f in filters), funding_requests))
-
-    logger.info(f"Got {len(funding_requests)} funding requests after applying filter {configuration.name}")
-    return funding_requests
+def _apply(configuration: FilterConfiguration, funding_requests: list[FundingRequest]) -> list[FundingRequest]:
+    """Keep the funding requests that pass every condition of a filter."""
+    filters = [filter_(configuration) for filter_ in FILTERS]
+    selected = [x for x in funding_requests if all(filter_.apply(x) for filter_ in filters)]
+    logger.info(f"Filter {configuration.name} selected {len(selected)} of {len(funding_requests)} funding requests")
+    return selected

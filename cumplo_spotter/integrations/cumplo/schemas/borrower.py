@@ -49,24 +49,21 @@ class BorrowerPortfolio(Portfolio):
 class Borrower(BaseModel):
     """Pydantic model for a funding request's borrower (solicitante)."""
 
-    id: int | None = Field(None)
     name: str | None = Field(None, alias="nombre_solicitante")
-    average_days_delinquent: int | None = Field(None)
     economic_sector: str | None = Field(None, alias="giro_detalle")
-    description: str | None = Field(..., alias="descripcion")
+    description: str | None = Field(None, alias="descripcion")
     portfolio: BorrowerPortfolio = Field(..., alias="historial")
     first_appearance: datetime | None = Field(None, alias="fecha_primera_operacion")
-    dicom: bool | None = Field(None)
 
     @field_validator("description", "name", mode="before")
     @classmethod
     def _format_text_field(cls, value: Any) -> str | None:
         """Clean the text value and return None if empty."""
-        return clean_text(value) or None
+        return clean_text(value or "") or None
 
     @field_validator("economic_sector", mode="before")
     @classmethod
     def _format_economic_sector(cls, value: Any) -> str | None:
         """Clean the value and checks if the economic sector is 'null' and return None."""
-        clean_value = clean_text(value)
-        return None if clean_value == "NULL" else clean_value
+        clean_value = clean_text(value or "")
+        return None if clean_value in {"", "NULL"} else clean_value

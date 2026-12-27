@@ -1,7 +1,7 @@
 """Pydantic models for Cumplo portfolio (historial) data."""
 
 from decimal import Decimal
-from typing import ClassVar
+from typing import Any, ClassVar
 
 from pydantic import BaseModel, Field, model_validator
 
@@ -26,8 +26,9 @@ class Portfolio(BaseModel):
 
     @model_validator(mode="before")
     @classmethod
-    def _format_portfolio_data(cls, value: list[dict]) -> dict:
+    def _format_portfolio_data(cls, value: list[dict] | None) -> Any:
         """Transform portfolio data from list of dicts to structured format."""
+        value = value or []  # NOTE: A company without history
         if not isinstance(value, list):
             return value
 
@@ -40,7 +41,7 @@ class Portfolio(BaseModel):
         }
 
         for item in value:
-            if not (mapping := cls.PORTFOLIO_STATUS_MAPPING.get(item["tipo"])):
+            if not (mapping := cls.PORTFOLIO_STATUS_MAPPING.get(item.get("tipo"))):
                 continue
 
             if (status := mapping.get("status")) not in portfolio:
