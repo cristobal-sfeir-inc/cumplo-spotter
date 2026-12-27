@@ -152,7 +152,6 @@ nosetests.xml
 coverage.xml
 *.cover
 .hypothesis/
-/tests/conftest.py
 
 # Translations
 *.mo
