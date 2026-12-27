@@ -9,9 +9,14 @@
     "dockerfile": "Dockerfile",
     "args": {
       "WORKSPACE_FOLDER": "${localWorkspaceFolderBasename}",
-      "POETRY_VERSION": "2.1.2"
+      "POETRY_VERSION": "2.4.1"
     }
   },
+  "containerEnv": {
+    "POETRY_HTTP_BASIC_CUMPLO_PYPI_USERNAME": "oauth2accesstoken",
+    "POETRY_HTTP_BASIC_CUMPLO_PYPI_PASSWORD": "${localEnv:CUMPLO_PYPI_TOKEN}"
+  },
+  "postCreateCommand": "poetry install",
   "customizations": {
     "vscode": {
       "extensions": [

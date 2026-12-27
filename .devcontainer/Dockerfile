@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/vscode/devcontainers/python:3.12-bookworm
+FROM mcr.microsoft.com/vscode/devcontainers/python:3.13-bookworm
 
 # Set up Python environment variables
 ENV LANG=C.UTF-8 \
@@ -17,8 +17,7 @@ ENV POETRY_VERSION=${POETRY_VERSION} \
     POETRY_NO_INTERACTION=1 \
     POETRY_VIRTUALENVS_CREATE=false \
     PIP_DISABLE_PIP_VERSION_CHECK=on \
-    PIP_DEFAULT_TIMEOUT=100 \
-    PIP_NO_CACHE_DIR=off
+    PIP_DEFAULT_TIMEOUT=100
 
 # Install OS package dependencies
 RUN apt-get update && \
@@ -29,16 +28,4 @@ RUN apt-get update && \
 # Install Poetry
 RUN pip install "poetry==$POETRY_VERSION"
 
-# Install Keyrings support for Google Artifact Registry
-RUN poetry self add keyrings.google-artifactregistry-auth
-
-# Copy only the dependencies related files
-COPY pyproject.toml poetry.lock ./
-COPY cumplo_spotter ./cumplo_spotter
-
-# Add the Google Cloud credentials
-COPY cumplo-pypi-credentials.json /tmp/cumplo-pypi-credentials.json
-ENV GOOGLE_APPLICATION_CREDENTIALS=/tmp/cumplo-pypi-credentials.json
-
-# Install all dependencies
-RUN poetry install
+# Dependencies are installed by postCreateCommand, so no registry credential is baked into the image
