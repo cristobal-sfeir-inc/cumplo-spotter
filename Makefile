@@ -7,14 +7,14 @@ lint:
 	@poetry run ruff check --no-fix .
 	@poetry run ruff format --check .
 	@poetry run basedpyright
-	@poetry run docformatter --check --recursive .
+	@poetry run docformatter --check $$(git ls-files '*.py')
 
 # Applies all auto-fixes (ruff + docformatter)
 .PHONY: format
 format:
 	@poetry run ruff format .
 	@poetry run ruff check --fix .
-	@poetry run docformatter --in-place --recursive .
+	@poetry run docformatter --in-place $$(git ls-files '*.py')
 
 # Activates the project configuration and logs in to gcloud
 .PHONY: login
