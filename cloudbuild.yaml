@@ -37,7 +37,7 @@ steps:
       - --quiet
 
 substitutions:
-  _DEPLOY_REGION: us-central1
+  _DEPLOY_REGION: southamerica-west1 # Cumplo refuses requests from outside Chile
   _IMAGE: us-central1-docker.pkg.dev/${PROJECT_ID}/cloud-run-source-deploy/cumplo-spotter/cumplo-spotter
 
 images: ["${_IMAGE}:$COMMIT_SHA"]
