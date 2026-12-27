@@ -4,9 +4,7 @@ from abc import ABC, abstractmethod
 from logging import getLogger
 from typing import final
 
-from cumplo_common.models import FilterConfiguration, FundingRequest
-
-from cumplo_spotter.models.cumplo.request_duration import DurationUnit
+from cumplo_common.models import DurationUnit, FilterConfiguration, FundingRequest
 
 logger = getLogger(__name__)
 
@@ -60,17 +58,6 @@ class MinimumAmountFilter(Filter):
             return True
 
         return funding_request.amount >= self.configuration.minimum_amount
-
-
-class MinimumScoreFilter(Filter):
-    """Exclude funding requests whose score is below the configured minimum."""
-
-    def _apply(self, funding_request: FundingRequest) -> bool:
-        """Filter out the funding requests that have a score lower than the minimum."""
-        if self.configuration.minimum_score is None:
-            return True
-
-        return funding_request.score >= self.configuration.minimum_score
 
 
 class MinimumMonthlyProfitFilter(Filter):

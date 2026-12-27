@@ -49,25 +49,24 @@ class Debtor(BaseModel):
     name: str | None = Field(None, alias="nombre_pagador")
     economic_sector: str | None = Field(None, alias="giro_detalle")
     portfolio: DebtorPortfolio = Field(..., alias="historial")
-    description: str | None = Field(..., alias="descripcion")
+    description: str | None = Field(None, alias="descripcion")
     first_appearance: datetime | None = Field(None, alias="fecha_primera_operacion")
-    dicom: bool | None = Field(None)
 
     @field_validator("name", mode="before")
     @classmethod
     def _format_name(cls, value: Any) -> str | None:
         """Clean the value and checks if the name is empty and returns None."""
-        return clean_text(value) or None
+        return clean_text(value or "") or None
 
     @field_validator("description", mode="before")
     @classmethod
     def _format_description(cls, value: Any) -> str | None:
         """Clean the value and checks if the description is empty and return None."""
-        return clean_text(value) or None
+        return clean_text(value or "") or None
 
     @field_validator("economic_sector", mode="before")
     @classmethod
     def _format_economic_sector(cls, value: Any) -> str | None:
         """Clean the value and checks if the economic sector is 'null' and return None."""
-        clean_value = clean_text(value)
-        return None if clean_value == "NULL" else clean_value
+        clean_value = clean_text(value or "")
+        return None if clean_value in {"", "NULL"} else clean_value

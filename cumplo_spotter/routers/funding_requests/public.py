@@ -1,4 +1,4 @@
-"""Public FastAPI routes for funding request retrieval and filtering."""
+"""Public routes: funding requests as seen by each user."""
 
 from http import HTTPStatus
 from logging import getLogger
@@ -10,39 +10,37 @@ from fastapi import APIRouter, HTTPException
 from fastapi.requests import Request
 
 from cumplo_spotter.business import funding_requests
+from cumplo_spotter.dependencies import Source
 
 logger = getLogger(__name__)
-
 
 router = APIRouter(prefix="/funding-requests")
 
 
 @router.get("", status_code=HTTPStatus.OK)
-def _get_funding_requests(_request: Request) -> list[dict]:
-    """Get a list of available funding requests."""
-    available_funding_requests = funding_requests.get_available()
-    return [funding_request.json() for funding_request in available_funding_requests]
+def _get_funding_requests(source: Source) -> list[dict]:
+    """Get the available funding requests, best first."""
+    return [funding_request.json() for funding_request in funding_requests.rank(source.get_available())]
 
 
 @router.get("/promising", status_code=HTTPStatus.OK)
-def _get_promising_funding_requests(request: Request) -> list[dict]:
-    """Get a list of promising funding requests based on the user's configuration."""
+def _get_promising_funding_requests(request: Request, source: Source) -> list[dict]:
+    """Get the available funding requests that match the user's filters, best first."""
     user = cast(User, request.state.user)
-    promising_funding_requests = funding_requests.get_promising(user)
-    return [request.json() for request in promising_funding_requests]
+    promising = funding_requests.select_promising(source.get_available(), user)
+    return [funding_request.json() for funding_request in promising]
 
 
 @router.get("/{id_funding_request}", status_code=HTTPStatus.OK)
-def _get_funding_request(id_funding_request: int) -> dict:
+def _get_funding_request(id_funding_request: int, source: Source) -> dict:
     """
-    Get a funding request by its ID.
+    Get an available funding request by its ID.
 
     Raises:
         HTTPException: If the funding request is not found.
 
     """
-    available_funding_requests = funding_requests.get_available()
-    for funding_request in available_funding_requests:
+    for funding_request in source.get_available():
         if funding_request.id == id_funding_request:
             return funding_request.json()
 
@@ -51,19 +49,10 @@ def _get_funding_request(id_funding_request: int) -> dict:
 
 @router.post(path="/filter", status_code=HTTPStatus.NO_CONTENT)
 def _filter_funding_requests(request: Request, payload: list[FundingRequest]) -> None:
-    """Filter a list of funding requests based on the user's filters."""
+    """Emit an event for each of the given funding requests that match the user's filters."""
     user = cast(User, request.state.user)
-    promising_funding_requests = set() if user.filters else set(payload)
+    promising = funding_requests.select_promising(payload, user)
+    logger.info(f"Found {len(promising)} promising funding requests for user {user.id}")
 
-    for filter_ in user.filters.values():
-        promising_funding_requests.update(funding_requests.filter_(list(payload), filter_))
-
-    if not promising_funding_requests:
-        logger.info(f"No promising funding requests for user {user.id}")
-        return
-
-    logger.info(f"Found {len(promising_funding_requests)} promising funding requests for user {user.id}")
-
-    for funding_request in promising_funding_requests:
-        logger.info(f"Notifying about funding request {funding_request.id} to user {user.id}")
+    for funding_request in promising:
         CloudPubSub.publish(funding_request.json(), PrivateEvent.FUNDING_REQUEST_PROMISING, id_user=str(user.id))

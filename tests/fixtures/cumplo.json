@@ -1,0 +1,4176 @@
+{
+ "vitrina": {
+  "country": "CL",
+  "active": [
+   {
+    "operationId": 1001,
+    "identifier": "EXAMPLE1",
+    "currencyCode": "CLP",
+    "fundedPercent": 43.0,
+    "amount": 65000000.0,
+    "remainingAmount": 36989108.0,
+    "annualRate": 25.0,
+    "investorCount": 7,
+    "installments": 8,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 243,
+     "unit": "day"
+    },
+    "product": {
+     "code": "CREDITO_CONTRATO",
+     "label": "Crédito contrato",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 1 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1002,
+    "identifier": "EXAMPLE2",
+    "currencyCode": "CLP",
+    "fundedPercent": 49.0,
+    "amount": 13200000.0,
+    "remainingAmount": 6675040.0,
+    "annualRate": 21.0,
+    "investorCount": 3,
+    "installments": 4,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 123,
+     "unit": "day"
+    },
+    "product": {
+     "code": "CAPITAL_TRABAJO",
+     "label": "Capital de Trabajo",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 2 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1003,
+    "identifier": "EXAMPLE3",
+    "currencyCode": "CLP",
+    "fundedPercent": 22.0,
+    "amount": 14879601.8469657,
+    "remainingAmount": 11587954.8469657,
+    "annualRate": 12.0,
+    "investorCount": 2,
+    "installments": 0,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 32,
+     "unit": "day"
+    },
+    "product": {
+     "code": "ANTICIPO_SERVIU",
+     "label": "Anticipo Estatal",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 3 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1004,
+    "identifier": "EXAMPLE4",
+    "currencyCode": "CLP",
+    "fundedPercent": 80.0,
+    "amount": 11000000.0,
+    "remainingAmount": 2177398.0,
+    "annualRate": 21.0,
+    "investorCount": 6,
+    "installments": 4,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 121,
+     "unit": "day"
+    },
+    "product": {
+     "code": "CAPITAL_TRABAJO",
+     "label": "Capital de Trabajo",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 4 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1005,
+    "identifier": "EXAMPLE5",
+    "currencyCode": "CLP",
+    "fundedPercent": 3.0,
+    "amount": 22671671.073506083,
+    "remainingAmount": 21971671.073506083,
+    "annualRate": 20.0,
+    "investorCount": 2,
+    "installments": 0,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 91,
+     "unit": "day"
+    },
+    "product": {
+     "code": "ANTICIPO_FACTURA",
+     "label": "Anticipo Factura",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 5 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1006,
+    "identifier": "EXAMPLE6",
+    "currencyCode": "CLP",
+    "fundedPercent": 34.0,
+    "amount": 33000000.0,
+    "remainingAmount": 21687600.0,
+    "annualRate": 19.0,
+    "investorCount": 2,
+    "installments": 4,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 123,
+     "unit": "day"
+    },
+    "product": {
+     "code": "CAPITAL_TRABAJO",
+     "label": "Capital de Trabajo",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 6 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1007,
+    "identifier": "EXAMPLE7",
+    "currencyCode": "CLP",
+    "fundedPercent": 52.0,
+    "amount": 45000000.0,
+    "remainingAmount": 21732347.0,
+    "annualRate": 25.0,
+    "investorCount": 7,
+    "installments": 4,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 123,
+     "unit": "day"
+    },
+    "product": {
+     "code": "CAPITAL_TRABAJO",
+     "label": "Capital de Trabajo",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 7 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1008,
+    "identifier": "EXAMPLE8",
+    "currencyCode": "CLP",
+    "fundedPercent": 34.0,
+    "amount": 25000000.0,
+    "remainingAmount": 16430000.0,
+    "annualRate": 19.0,
+    "investorCount": 2,
+    "installments": 4,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 123,
+     "unit": "day"
+    },
+    "product": {
+     "code": "CREDITO_CONTRATO",
+     "label": "Crédito contrato",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 8 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1009,
+    "identifier": "EXAMPLE9",
+    "currencyCode": "CLP",
+    "fundedPercent": 95.0,
+    "amount": 71600000.0,
+    "remainingAmount": 3563983.0,
+    "annualRate": 21.0,
+    "investorCount": 20,
+    "installments": 1,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 35,
+     "unit": "day"
+    },
+    "product": {
+     "code": "ONE_SHOT",
+     "label": "One Shot",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 9 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1010,
+    "identifier": "EXAMPLE10",
+    "currencyCode": "CLP",
+    "fundedPercent": 54.0,
+    "amount": 10000000.0,
+    "remainingAmount": 4647178.0,
+    "annualRate": 19.0,
+    "investorCount": 5,
+    "installments": 1,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 61,
+     "unit": "day"
+    },
+    "product": {
+     "code": "CREDITO_ORDEN_COMPRA",
+     "label": "Crédito orden de compra",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 10 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1011,
+    "identifier": "EXAMPLE11",
+    "currencyCode": "CLP",
+    "fundedPercent": 18.0,
+    "amount": 11966972.961306555,
+    "remainingAmount": 9766882.961306555,
+    "annualRate": 16.3,
+    "investorCount": 2,
+    "installments": 0,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 37,
+     "unit": "day"
+    },
+    "product": {
+     "code": "ANTICIPO_FACTURA",
+     "label": "Anticipo Factura",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 11 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1012,
+    "identifier": "EXAMPLE12",
+    "currencyCode": "CLP",
+    "fundedPercent": 82.0,
+    "amount": 16451169.730265604,
+    "remainingAmount": 2995727.7302656043,
+    "annualRate": 16.5,
+    "investorCount": 13,
+    "installments": 0,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 19,
+     "unit": "day"
+    },
+    "product": {
+     "code": "EXTENSION_PLAZO_PAGO",
+     "label": "Capital de Trabajo",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 12 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1013,
+    "identifier": "EXAMPLE13",
+    "currencyCode": "CLP",
+    "fundedPercent": 40.0,
+    "amount": 28030000.0,
+    "remainingAmount": 16768059.0,
+    "annualRate": 21.0,
+    "investorCount": 4,
+    "installments": 6,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 182,
+     "unit": "day"
+    },
+    "product": {
+     "code": "CREDITO_CONTRATO",
+     "label": "Crédito contrato",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 13 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1014,
+    "identifier": "EXAMPLE14",
+    "currencyCode": "CLP",
+    "fundedPercent": 65.0,
+    "amount": 45000855.16564418,
+    "remainingAmount": 15793140.165644176,
+    "annualRate": 15.0,
+    "investorCount": 13,
+    "installments": 0,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 45,
+     "unit": "day"
+    },
+    "product": {
+     "code": "ANTICIPO_SERVIU",
+     "label": "Anticipo Estatal",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 14 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1015,
+    "identifier": "EXAMPLE15",
+    "currencyCode": "CLP",
+    "fundedPercent": 34.0,
+    "amount": 56800000.0,
+    "remainingAmount": 37328960.0,
+    "annualRate": 19.0,
+    "investorCount": 2,
+    "installments": 6,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 185,
+     "unit": "day"
+    },
+    "product": {
+     "code": "CREDITO_CONTRATO",
+     "label": "Crédito contrato",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 15 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1016,
+    "identifier": "EXAMPLE16",
+    "currencyCode": "CLP",
+    "fundedPercent": 35.0,
+    "amount": 83000000.0,
+    "remainingAmount": 54197600.0,
+    "annualRate": 21.0,
+    "investorCount": 3,
+    "installments": 8,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 244,
+     "unit": "day"
+    },
+    "product": {
+     "code": "CREDITO_CONTRATO",
+     "label": "Crédito contrato",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 16 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   },
+   {
+    "operationId": 1017,
+    "identifier": "EXAMPLE17",
+    "currencyCode": "CLP",
+    "fundedPercent": 36.0,
+    "amount": 55000000.0,
+    "remainingAmount": 35119874.0,
+    "annualRate": 25.0,
+    "investorCount": 6,
+    "installments": 4,
+    "discountPercent": 100.0,
+    "term": {
+     "value": 123,
+     "unit": "day"
+    },
+    "product": {
+     "code": "CAPITAL_TRABAJO",
+     "label": "Capital de Trabajo",
+     "risk": {
+      "name": "Alto",
+      "code": "alto"
+     }
+    },
+    "payerName": "Pagador 17 SpA",
+    "payerLogo": "https://example.com/logo.png"
+   }
+  ],
+  "legacy": []
+ },
+ "details": {
+  "1001": {
+   "data": {
+    "attributes": {
+     "tir": 23.27,
+     "tasa_anual": 25,
+     "cuotas": 8,
+     "plazo": {
+      "type": "day",
+      "value": 243
+     },
+     "moneda": "CLP",
+     "codigo_producto": "CREDITO_CONTRATO",
+     "fecha_vencimiento": "2027-08-24T00:00:00.000Z",
+     "max_inversion": 36989108,
+     "total_inversion": 28010892,
+     "monto_financiar": 65000000,
+     "porcentaje_inversion": 43,
+     "cantidad_inversionistas": 7,
+     "id_operacion": "1001",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 360148521
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 5
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 333500000
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 2
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 360148521
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 5
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 2
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 333500000
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 7
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 693648521
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "52%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "48%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-05-13T17:05:46.100Z",
+      "nombre_solicitante": "Empresa 1 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. .",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1002": {
+   "data": {
+    "attributes": {
+     "tir": 19.54,
+     "tasa_anual": 21,
+     "cuotas": 4,
+     "plazo": {
+      "type": "day",
+      "value": 123
+     },
+     "moneda": "CLP",
+     "codigo_producto": "CAPITAL_TRABAJO",
+     "fecha_vencimiento": "2027-04-27T00:00:00.000Z",
+     "max_inversion": 6675040,
+     "total_inversion": 6524960,
+     "monto_financiar": 13200000,
+     "porcentaje_inversion": 49,
+     "cantidad_inversionistas": 3,
+     "id_operacion": "1002",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 16234420
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 83974429
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 5
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 16234420
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 5
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 83974429
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 6
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 100208849
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "16%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "84%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-08-28T19:59:49.939Z",
+      "nombre_solicitante": "Empresa 2 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Sin DICOM.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1003": {
+   "data": {
+    "attributes": {
+     "tir": 9.67,
+     "tasa_anual": 12,
+     "cuotas": 1,
+     "plazo": {
+      "type": "day",
+      "value": 32
+     },
+     "moneda": "CLP",
+     "codigo_producto": "ANTICIPO_SERVIU",
+     "fecha_vencimiento": "2027-01-26T00:00:00.000Z",
+     "max_inversion": 11587955,
+     "total_inversion": 3291647,
+     "monto_financiar": 14879601.8469657,
+     "porcentaje_inversion": 22,
+     "cantidad_inversionistas": 2,
+     "id_operacion": "1003",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 1569734421
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 14
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 1873658868
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 33
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 1569734421
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 14
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 33
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 1873658868
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 47
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 3443393289
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "46%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "54%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-10-02T13:18:06.627Z",
+      "nombre_solicitante": "Empresa 3 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": [
+      {
+       "historial": [
+        {
+         "tipo": "monto_pagadas_plazo_normal_pagador",
+         "cantidad": 57290091792.860985
+        },
+        {
+         "tipo": "cantidad_pagadas_plazo_normal_pagador",
+         "cantidad": 995
+        },
+        {
+         "tipo": "monto_pagadas_en_mora_pagador",
+         "cantidad": 339973120
+        },
+        {
+         "tipo": "cantidad_pagadas_en_mora_pagador",
+         "cantidad": 12
+        },
+        {
+         "tipo": "monto_operaciones_activas_pagador",
+         "cantidad": 4978868661.952
+        },
+        {
+         "tipo": "cantidad_operaciones_activas_pagador",
+         "cantidad": 157
+        },
+        {
+         "tipo": "cantidad_operaciones_mora_menor_30_pagador",
+         "cantidad": 21
+        },
+        {
+         "tipo": "monto_operaciones_mora_menor_30_pagador",
+         "cantidad": 312146880.684
+        },
+        {
+         "tipo": "cantidad_operaciones_mora_mayor_30_pagador",
+         "cantidad": 1
+        },
+        {
+         "tipo": "monto_operaciones_mora_mayor_30_pagador",
+         "cantidad": 81773662
+        },
+        {
+         "tipo": "monto_pagadas_pagador",
+         "cantidad": 57630064912.860985
+        },
+        {
+         "tipo": "cantidad_pagadas_pagador",
+         "cantidad": 1007
+        },
+        {
+         "tipo": "cantidad_vigentes_pagador",
+         "cantidad": 179
+        },
+        {
+         "tipo": "monto_vigentes_pagador",
+         "cantidad": 5372789204.636
+        },
+        {
+         "tipo": "cantidad_total_pagador",
+         "cantidad": 1186
+        },
+        {
+         "tipo": "monto_total_pagador",
+         "cantidad": 63002854117.49699
+        }
+       ],
+       "participacion": 100,
+       "fecha_primera_operacion": "2025-01-16T15:14:29.979Z",
+       "nombre_pagador": "Empresa 31 SpA",
+       "giro_detalle": "SERVICIOS",
+       "descripcion": "Empresa de ejemplo.",
+       "numero_identificador": "11.111.111-1"
+      }
+     ],
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Sin DICOM.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1004": {
+   "data": {
+    "attributes": {
+     "tir": 19.55,
+     "tasa_anual": 21,
+     "cuotas": 4,
+     "plazo": {
+      "type": "day",
+      "value": 121
+     },
+     "moneda": "CLP",
+     "codigo_producto": "CAPITAL_TRABAJO",
+     "fecha_vencimiento": "2027-04-24T00:00:00.000Z",
+     "max_inversion": 2177398,
+     "total_inversion": 8822602,
+     "monto_financiar": 11000000,
+     "porcentaje_inversion": 80,
+     "cantidad_inversionistas": 6,
+     "id_operacion": "1004",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 549530135
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 28
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 31894490
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 2
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 549530135
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 28
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 2
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 31894490
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 30
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 581424625
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "95%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "5%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2025-01-16T15:14:29.979Z",
+      "nombre_solicitante": "Empresa 4 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Cliente con DICOM no relevante. Con DICOM no relevante.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1005": {
+   "data": {
+    "attributes": {
+     "tir": 18.55,
+     "tasa_anual": 20,
+     "cuotas": 1,
+     "plazo": {
+      "type": "day",
+      "value": 91
+     },
+     "moneda": "CLP",
+     "codigo_producto": "ANTICIPO_FACTURA",
+     "fecha_vencimiento": "2027-03-26T00:00:00.000Z",
+     "max_inversion": 21971671,
+     "total_inversion": 700000,
+     "monto_financiar": 22671671.073506083,
+     "porcentaje_inversion": 3,
+     "cantidad_inversionistas": 2,
+     "id_operacion": "1005",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 29190105
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 29190105
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 29190105
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "100%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2025-11-19T18:29:05.373Z",
+      "nombre_solicitante": "Empresa 5 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": [
+      {
+       "historial": [
+        {
+         "tipo": "monto_pagadas_plazo_normal_pagador",
+         "cantidad": 156305572
+        },
+        {
+         "tipo": "cantidad_pagadas_plazo_normal_pagador",
+         "cantidad": 4
+        },
+        {
+         "tipo": "monto_pagadas_en_mora_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "cantidad_pagadas_en_mora_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_operaciones_activas_pagador",
+         "cantidad": 3753260
+        },
+        {
+         "tipo": "cantidad_operaciones_activas_pagador",
+         "cantidad": 1
+        },
+        {
+         "tipo": "cantidad_operaciones_mora_menor_30_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_operaciones_mora_menor_30_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "cantidad_operaciones_mora_mayor_30_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_operaciones_mora_mayor_30_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_pagadas_pagador",
+         "cantidad": 156305572
+        },
+        {
+         "tipo": "cantidad_pagadas_pagador",
+         "cantidad": 4
+        },
+        {
+         "tipo": "cantidad_vigentes_pagador",
+         "cantidad": 1
+        },
+        {
+         "tipo": "monto_vigentes_pagador",
+         "cantidad": 3753260
+        },
+        {
+         "tipo": "cantidad_total_pagador",
+         "cantidad": 5
+        },
+        {
+         "tipo": "monto_total_pagador",
+         "cantidad": 160058832
+        }
+       ],
+       "participacion": 100,
+       "fecha_primera_operacion": "2025-01-31T15:53:57.208Z",
+       "nombre_pagador": "Empresa 51 SpA",
+       "giro_detalle": "SERVICIOS",
+       "descripcion": "Empresa de ejemplo.",
+       "numero_identificador": "11.111.111-1"
+      }
+     ],
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Deudor con DICOM no relevante. Cliente con DICOM. Con DICOM no relevante.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1006": {
+   "data": {
+    "attributes": {
+     "tir": 17.27,
+     "tasa_anual": 19,
+     "cuotas": 4,
+     "plazo": {
+      "type": "day",
+      "value": 123
+     },
+     "moneda": "CLP",
+     "codigo_producto": "CAPITAL_TRABAJO",
+     "fecha_vencimiento": "2027-04-27T00:00:00.000Z",
+     "max_inversion": 21687600,
+     "total_inversion": 11312400,
+     "monto_financiar": 33000000,
+     "porcentaje_inversion": 34,
+     "cantidad_inversionistas": 2,
+     "id_operacion": "1006",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-10-08T12:25:51.310Z",
+      "nombre_solicitante": "Empresa 6 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Sin DICOM.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1007": {
+   "data": {
+    "attributes": {
+     "tir": 24.16,
+     "tasa_anual": 25,
+     "cuotas": 4,
+     "plazo": {
+      "type": "day",
+      "value": 123
+     },
+     "moneda": "CLP",
+     "codigo_producto": "CAPITAL_TRABAJO",
+     "fecha_vencimiento": "2027-04-27T00:00:00.000Z",
+     "max_inversion": 21732347,
+     "total_inversion": 23267653,
+     "monto_financiar": 45000000,
+     "porcentaje_inversion": 52,
+     "cantidad_inversionistas": 7,
+     "id_operacion": "1007",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-12-23T19:44:09.984Z",
+      "nombre_solicitante": "Empresa 7 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Cliente con DICOM no relevante. Con DICOM no relevante.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1008": {
+   "data": {
+    "attributes": {
+     "tir": 17.27,
+     "tasa_anual": 19,
+     "cuotas": 4,
+     "plazo": {
+      "type": "day",
+      "value": 123
+     },
+     "moneda": "CLP",
+     "codigo_producto": "CREDITO_CONTRATO",
+     "fecha_vencimiento": "2027-04-27T00:00:00.000Z",
+     "max_inversion": 16430000,
+     "total_inversion": 8570000,
+     "monto_financiar": 25000000,
+     "porcentaje_inversion": 34,
+     "cantidad_inversionistas": 2,
+     "id_operacion": "1008",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-11-25T21:14:37.572Z",
+      "nombre_solicitante": "Empresa 8 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Sin DICOM.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1009": {
+   "data": {
+    "attributes": {
+     "tir": 20,
+     "tasa_anual": 21,
+     "cuotas": 1,
+     "plazo": {
+      "type": "day",
+      "value": 35
+     },
+     "moneda": "CLP",
+     "codigo_producto": "ONE_SHOT",
+     "fecha_vencimiento": "2027-01-28T00:00:00.000Z",
+     "max_inversion": 3563983,
+     "total_inversion": 68036017,
+     "monto_financiar": 71600000,
+     "porcentaje_inversion": 95,
+     "cantidad_inversionistas": 20,
+     "id_operacion": "1009",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 1395759968
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 24
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 188094065
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 2
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 1395759968
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 24
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 2
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 188094065
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 26
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 1583854033
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "88%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "12%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-03-20T20:25:06.613Z",
+      "nombre_solicitante": "Empresa 9 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Sin DICOM.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1010": {
+   "data": {
+    "attributes": {
+     "tir": 17.53,
+     "tasa_anual": 19,
+     "cuotas": 1,
+     "plazo": {
+      "type": "day",
+      "value": 61
+     },
+     "moneda": "CLP",
+     "codigo_producto": "CREDITO_ORDEN_COMPRA",
+     "fecha_vencimiento": "2027-02-23T00:00:00.000Z",
+     "max_inversion": 4647178,
+     "total_inversion": 5352822,
+     "monto_financiar": 10000000,
+     "porcentaje_inversion": 54,
+     "cantidad_inversionistas": 5,
+     "id_operacion": "1010",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 277024000
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 5
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 277024000
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 5
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 5
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 277024000
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "100%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-09-01T19:40:58.199Z",
+      "nombre_solicitante": "Empresa 10 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Sin DICOM.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1011": {
+   "data": {
+    "attributes": {
+     "tir": 14.5,
+     "tasa_anual": 16.3,
+     "cuotas": 1,
+     "plazo": {
+      "type": "day",
+      "value": 37
+     },
+     "moneda": "CLP",
+     "codigo_producto": "ANTICIPO_FACTURA",
+     "fecha_vencimiento": "2027-01-30T00:00:00.000Z",
+     "max_inversion": 9766883,
+     "total_inversion": 2200090,
+     "monto_financiar": 11966972.961306555,
+     "porcentaje_inversion": 18,
+     "cantidad_inversionistas": 2,
+     "id_operacion": "1011",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 12167453
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 12167453
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 12167453
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "100%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-09-10T18:27:07.854Z",
+      "nombre_solicitante": "Empresa 11 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": [
+      {
+       "historial": [
+        {
+         "tipo": "monto_pagadas_plazo_normal_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "cantidad_pagadas_plazo_normal_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_pagadas_en_mora_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "cantidad_pagadas_en_mora_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_operaciones_activas_pagador",
+         "cantidad": 12167453
+        },
+        {
+         "tipo": "cantidad_operaciones_activas_pagador",
+         "cantidad": 1
+        },
+        {
+         "tipo": "cantidad_operaciones_mora_menor_30_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_operaciones_mora_menor_30_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "cantidad_operaciones_mora_mayor_30_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_operaciones_mora_mayor_30_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_pagadas_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "cantidad_pagadas_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "cantidad_vigentes_pagador",
+         "cantidad": 1
+        },
+        {
+         "tipo": "monto_vigentes_pagador",
+         "cantidad": 12167453
+        },
+        {
+         "tipo": "cantidad_total_pagador",
+         "cantidad": 1
+        },
+        {
+         "tipo": "monto_total_pagador",
+         "cantidad": 12167453
+        }
+       ],
+       "participacion": 100,
+       "fecha_primera_operacion": "2026-10-28T15:56:37.266Z",
+       "nombre_pagador": "Empresa 111 SpA",
+       "giro_detalle": "SERVICIOS",
+       "descripcion": "Empresa de ejemplo.",
+       "numero_identificador": "11.111.111-1"
+      }
+     ],
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Cliente con DICOM. Sin DICOM. Con DICOM.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1012": {
+   "data": {
+    "attributes": {
+     "tir": 14.78,
+     "tasa_anual": 16.5,
+     "cuotas": 1,
+     "plazo": {
+      "type": "day",
+      "value": 19
+     },
+     "moneda": "CLP",
+     "codigo_producto": "EXTENSION_PLAZO_PAGO",
+     "fecha_vencimiento": "2027-01-12T00:00:00.000Z",
+     "max_inversion": 2995728,
+     "total_inversion": 13455442,
+     "monto_financiar": 16451169.730265604,
+     "porcentaje_inversion": 82,
+     "cantidad_inversionistas": 13,
+     "id_operacion": "1012",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 64506827
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 2
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 1589209
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 12333838
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 64506827
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 2
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 2
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 13923047
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 4
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 78429874
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "82%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "2%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "16%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2025-12-19T19:52:27.352Z",
+      "nombre_solicitante": "Empresa 12 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": [
+      {
+       "historial": [
+        {
+         "tipo": "monto_pagadas_plazo_normal_pagador",
+         "cantidad": 294006538
+        },
+        {
+         "tipo": "cantidad_pagadas_plazo_normal_pagador",
+         "cantidad": 12
+        },
+        {
+         "tipo": "monto_pagadas_en_mora_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "cantidad_pagadas_en_mora_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_operaciones_activas_pagador",
+         "cantidad": 1589209
+        },
+        {
+         "tipo": "cantidad_operaciones_activas_pagador",
+         "cantidad": 1
+        },
+        {
+         "tipo": "cantidad_operaciones_mora_menor_30_pagador",
+         "cantidad": 1
+        },
+        {
+         "tipo": "monto_operaciones_mora_menor_30_pagador",
+         "cantidad": 12333838
+        },
+        {
+         "tipo": "cantidad_operaciones_mora_mayor_30_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_operaciones_mora_mayor_30_pagador",
+         "cantidad": 0
+        },
+        {
+         "tipo": "monto_pagadas_pagador",
+         "cantidad": 294006538
+        },
+        {
+         "tipo": "cantidad_pagadas_pagador",
+         "cantidad": 12
+        },
+        {
+         "tipo": "cantidad_vigentes_pagador",
+         "cantidad": 2
+        },
+        {
+         "tipo": "monto_vigentes_pagador",
+         "cantidad": 13923047
+        },
+        {
+         "tipo": "cantidad_total_pagador",
+         "cantidad": 14
+        },
+        {
+         "tipo": "monto_total_pagador",
+         "cantidad": 307929585
+        }
+       ],
+       "participacion": 100,
+       "fecha_primera_operacion": "2026-05-12T18:55:36.803Z",
+       "nombre_pagador": "Empresa 121 SpA",
+       "giro_detalle": "SERVICIOS",
+       "descripcion": "Empresa de ejemplo.",
+       "numero_identificador": "11.111.111-1"
+      }
+     ],
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Sin DICOM.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1013": {
+   "data": {
+    "attributes": {
+     "tir": 19.24,
+     "tasa_anual": 21,
+     "cuotas": 6,
+     "plazo": {
+      "type": "day",
+      "value": 182
+     },
+     "moneda": "CLP",
+     "codigo_producto": "CREDITO_CONTRATO",
+     "fecha_vencimiento": "2027-06-18T00:00:00.000Z",
+     "max_inversion": 16768059,
+     "total_inversion": 11261941,
+     "monto_financiar": 28030000,
+     "porcentaje_inversion": 40,
+     "cantidad_inversionistas": 4,
+     "id_operacion": "1013",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 299480382
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 24
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 40185472
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 6
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 299480382
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 24
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 6
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 40185472
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 30
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 339665854
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "88%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "12%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-04-09T15:42:20.904Z",
+      "nombre_solicitante": "Empresa 13 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Cliente con DICOM no relevante. Con DICOM no relevante.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1014": {
+   "data": {
+    "attributes": {
+     "tir": 13,
+     "tasa_anual": 15,
+     "cuotas": 1,
+     "plazo": {
+      "type": "day",
+      "value": 45
+     },
+     "moneda": "CLP",
+     "codigo_producto": "ANTICIPO_SERVIU",
+     "fecha_vencimiento": "2027-02-06T00:00:00.000Z",
+     "max_inversion": 15793140,
+     "total_inversion": 29207715,
+     "monto_financiar": 45000855.16564418,
+     "porcentaje_inversion": 65,
+     "cantidad_inversionistas": 13,
+     "id_operacion": "1014",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 15985920
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 15985920
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 15985920
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "100%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-11-19T19:02:24.077Z",
+      "nombre_solicitante": "Empresa 14 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": [
+      {
+       "historial": [
+        {
+         "tipo": "monto_pagadas_plazo_normal_pagador",
+         "cantidad": 9745204762.689999
+        },
+        {
+         "tipo": "cantidad_pagadas_plazo_normal_pagador",
+         "cantidad": 186
+        },
+        {
+         "tipo": "monto_pagadas_en_mora_pagador",
+         "cantidad": 60604430
+        },
+        {
+         "tipo": "cantidad_pagadas_en_mora_pagador",
+         "cantidad": 1
+        },
+        {
+         "tipo": "monto_operaciones_activas_pagador",
+         "cantidad": 1656886789.312
+        },
+        {
+         "tipo": "cantidad_operaciones_activas_pagador",
+         "cantidad": 38
+        },
+        {
+         "tipo": "cantidad_operaciones_mora_menor_30_pagador",
+         "cantidad": 8
+        },
+        {
+         "tipo": "monto_operaciones_mora_menor_30_pagador",
+         "cantidad": 252301894
+        },
+        {
+         "tipo": "cantidad_operaciones_mora_mayor_30_pagador",
+         "cantidad": 13
+        },
+        {
+         "tipo": "monto_operaciones_mora_mayor_30_pagador",
+         "cantidad": 173158828
+        },
+        {
+         "tipo": "monto_pagadas_pagador",
+         "cantidad": 9805809192.689999
+        },
+        {
+         "tipo": "cantidad_pagadas_pagador",
+         "cantidad": 187
+        },
+        {
+         "tipo": "cantidad_vigentes_pagador",
+         "cantidad": 59
+        },
+        {
+         "tipo": "monto_vigentes_pagador",
+         "cantidad": 2082347511.312
+        },
+        {
+         "tipo": "cantidad_total_pagador",
+         "cantidad": 246
+        },
+        {
+         "tipo": "monto_total_pagador",
+         "cantidad": 11888156704.001999
+        }
+       ],
+       "participacion": 100,
+       "fecha_primera_operacion": "2025-01-03T20:22:08.170Z",
+       "nombre_pagador": "Empresa 141 SpA",
+       "giro_detalle": "SERVICIOS",
+       "descripcion": "Empresa de ejemplo.",
+       "numero_identificador": "11.111.111-1"
+      }
+     ],
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Sin DICOM.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1015": {
+   "data": {
+    "attributes": {
+     "tir": 17.03,
+     "tasa_anual": 19,
+     "cuotas": 6,
+     "plazo": {
+      "type": "day",
+      "value": 185
+     },
+     "moneda": "CLP",
+     "codigo_producto": "CREDITO_CONTRATO",
+     "fecha_vencimiento": "2027-06-25T00:00:00.000Z",
+     "max_inversion": 37328960,
+     "total_inversion": 19471040,
+     "monto_financiar": 56800000,
+     "porcentaje_inversion": 34,
+     "cantidad_inversionistas": 2,
+     "id_operacion": "1015",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 68565000
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 3
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 53000000
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 68565000
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 3
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 53000000
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 4
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 121565000
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "56%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "44%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2025-04-16T17:40:44.947Z",
+      "nombre_solicitante": "Empresa 15 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Sin DICOM.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1016": {
+   "data": {
+    "attributes": {
+     "tir": 18.95,
+     "tasa_anual": 21,
+     "cuotas": 8,
+     "plazo": {
+      "type": "day",
+      "value": 244
+     },
+     "moneda": "CLP",
+     "codigo_producto": "CREDITO_CONTRATO",
+     "fecha_vencimiento": "2027-08-17T00:00:00.000Z",
+     "max_inversion": 54197600,
+     "total_inversion": 28802400,
+     "monto_financiar": 83000000,
+     "porcentaje_inversion": 35,
+     "cantidad_inversionistas": 3,
+     "id_operacion": "1016",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 50000000
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 50000000
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 50000000
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "100%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2026-06-04T19:22:32.614Z",
+      "nombre_solicitante": "Empresa 16 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Cliente con DICOM no relevante. Con DICOM no relevante.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  },
+  "1017": {
+   "data": {
+    "attributes": {
+     "tir": 24.16,
+     "tasa_anual": 25,
+     "cuotas": 4,
+     "plazo": {
+      "type": "day",
+      "value": 123
+     },
+     "moneda": "CLP",
+     "codigo_producto": "CAPITAL_TRABAJO",
+     "fecha_vencimiento": "2027-04-20T00:00:00.000Z",
+     "max_inversion": 35119874,
+     "total_inversion": 19880126,
+     "monto_financiar": 55000000,
+     "porcentaje_inversion": 36,
+     "cantidad_inversionistas": 6,
+     "id_operacion": "1017",
+     "solicitante": {
+      "historial": [
+       {
+        "tipo": "monto_pagadas_plazo_normal_solicitante",
+        "cantidad": 11500000
+       },
+       {
+        "tipo": "cantidad_pagadas_plazo_normal_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_pagadas_en_mora_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_activas_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_menor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_operaciones_mora_mayor_30_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_pagadas_solicitante",
+        "cantidad": 11500000
+       },
+       {
+        "tipo": "cantidad_pagadas_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "cantidad_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "monto_vigentes_solicitante",
+        "cantidad": 0
+       },
+       {
+        "tipo": "cantidad_total_solicitante",
+        "cantidad": 1
+       },
+       {
+        "tipo": "monto_total_solicitante",
+        "cantidad": 11500000
+       },
+       {
+        "tipo": "porcentaje_pagado_plazo_normal",
+        "cantidad": "100%"
+       },
+       {
+        "tipo": "porcentaje_pagado_mora",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_monto_activo",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_menor_30",
+        "cantidad": "0%"
+       },
+       {
+        "tipo": "porcentaje_en_mora_mayor_30",
+        "cantidad": "0%"
+       }
+      ],
+      "fecha_primera_operacion": "2025-04-21T18:16:14.832Z",
+      "nombre_solicitante": "Empresa 17 SpA",
+      "giro_detalle": "SERVICIOS",
+      "descripcion": "Empresa de ejemplo.",
+      "numero_identificador": "11.111.111-1"
+     },
+     "pagadores": null,
+     "vitrina_descripcion_empresa_solicitante": "Empresa de ejemplo. Cliente con DICOM. Con DICOM.",
+     "vitrina_descripcion_empresa_deudora": "Empresa de ejemplo. ."
+    }
+   }
+  }
+ },
+ "simulations": {
+  "1001": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 11127,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 11127
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 86265,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 137174,
+       "monto_cuota": 114257,
+       "interes": 22917,
+       "fecha_vencimiento": "2027-01-25",
+       "monto_recibir": 136875
+      },
+      {
+       "monto_pagar_momento": 137174,
+       "monto_cuota": 119336,
+       "interes": 17838,
+       "fecha_vencimiento": "2027-02-23",
+       "monto_recibir": 136587
+      },
+      {
+       "monto_pagar_momento": 137174,
+       "monto_cuota": 122272,
+       "interes": 14902,
+       "fecha_vencimiento": "2027-03-23",
+       "monto_recibir": 136301
+      },
+      {
+       "monto_pagar_momento": 137174,
+       "monto_cuota": 123307,
+       "interes": 13867,
+       "fecha_vencimiento": "2027-04-23",
+       "monto_recibir": 135990
+      },
+      {
+       "monto_pagar_momento": 137174,
+       "monto_cuota": 125962,
+       "interes": 11212,
+       "fecha_vencimiento": "2027-05-24",
+       "monto_recibir": 135655
+      },
+      {
+       "monto_pagar_momento": 137174,
+       "monto_cuota": 128948,
+       "interes": 8226,
+       "fecha_vencimiento": "2027-06-23",
+       "monto_recibir": 135312
+      },
+      {
+       "monto_pagar_momento": 137174,
+       "monto_cuota": 131634,
+       "interes": 5540,
+       "fecha_vencimiento": "2027-07-23",
+       "monto_recibir": 134960
+      },
+      {
+       "monto_pagar_momento": 137174,
+       "monto_cuota": 134283,
+       "interes": 2891,
+       "fecha_vencimiento": "2027-08-23",
+       "monto_recibir": 134585
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-01-25",
+       "diaEstipulados": 33,
+       "montoPagar": 137174,
+       "capital": 114257,
+       "interes": 22917,
+       "feeSalida": 299,
+       "montoRecibir": 136875
+      },
+      {
+       "noCuota": 2,
+       "fechaPago": "2027-02-23",
+       "diaEstipulados": 29,
+       "montoPagar": 137174,
+       "capital": 119336,
+       "interes": 17838,
+       "feeSalida": 587,
+       "montoRecibir": 136587
+      },
+      {
+       "noCuota": 3,
+       "fechaPago": "2027-03-23",
+       "diaEstipulados": 28,
+       "montoPagar": 137174,
+       "capital": 122272,
+       "interes": 14902,
+       "feeSalida": 873,
+       "montoRecibir": 136301
+      },
+      {
+       "noCuota": 4,
+       "fechaPago": "2027-04-23",
+       "diaEstipulados": 31,
+       "montoPagar": 137174,
+       "capital": 123307,
+       "interes": 13867,
+       "feeSalida": 1184,
+       "montoRecibir": 135990
+      },
+      {
+       "noCuota": 5,
+       "fechaPago": "2027-05-24",
+       "diaEstipulados": 31,
+       "montoPagar": 137174,
+       "capital": 125962,
+       "interes": 11212,
+       "feeSalida": 1519,
+       "montoRecibir": 135655
+      },
+      {
+       "noCuota": 6,
+       "fechaPago": "2027-06-23",
+       "diaEstipulados": 30,
+       "montoPagar": 137174,
+       "capital": 128948,
+       "interes": 8226,
+       "feeSalida": 1862,
+       "montoRecibir": 135312
+      },
+      {
+       "noCuota": 7,
+       "fechaPago": "2027-07-23",
+       "diaEstipulados": 30,
+       "montoPagar": 137174,
+       "capital": 131634,
+       "interes": 5540,
+       "feeSalida": 2214,
+       "montoRecibir": 134960
+      },
+      {
+       "noCuota": 8,
+       "fechaPago": "2027-08-23",
+       "diaEstipulados": 31,
+       "montoPagar": 137174,
+       "capital": 134283,
+       "interes": 2891,
+       "feeSalida": 2589,
+       "montoRecibir": 134585
+      }
+     ]
+    }
+   }
+  },
+  "1002": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 6144,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 6144
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 39032,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 261294,
+       "monto_cuota": 242627,
+       "interes": 18667,
+       "fecha_vencimiento": "2027-01-25",
+       "monto_recibir": 260678
+      },
+      {
+       "monto_pagar_momento": 261294,
+       "monto_cuota": 248040,
+       "interes": 13254,
+       "fecha_vencimiento": "2027-02-24",
+       "monto_recibir": 260074
+      },
+      {
+       "monto_pagar_momento": 261294,
+       "monto_cuota": 252975,
+       "interes": 8319,
+       "fecha_vencimiento": "2027-03-24",
+       "monto_recibir": 259488
+      },
+      {
+       "monto_pagar_momento": 261294,
+       "monto_cuota": 256359,
+       "interes": 4935,
+       "fecha_vencimiento": "2027-04-26",
+       "monto_recibir": 258792
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-01-25",
+       "diaEstipulados": 32,
+       "montoPagar": 261294,
+       "capital": 242627,
+       "interes": 18667,
+       "feeSalida": 616,
+       "montoRecibir": 260678
+      },
+      {
+       "noCuota": 2,
+       "fechaPago": "2027-02-24",
+       "diaEstipulados": 30,
+       "montoPagar": 261294,
+       "capital": 248040,
+       "interes": 13254,
+       "feeSalida": 1220,
+       "montoRecibir": 260074
+      },
+      {
+       "noCuota": 3,
+       "fechaPago": "2027-03-24",
+       "diaEstipulados": 28,
+       "montoPagar": 261294,
+       "capital": 252975,
+       "interes": 8319,
+       "feeSalida": 1806,
+       "montoRecibir": 259488
+      },
+      {
+       "noCuota": 4,
+       "fechaPago": "2027-04-26",
+       "diaEstipulados": 33,
+       "montoPagar": 261294,
+       "capital": 256359,
+       "interes": 4935,
+       "feeSalida": 2502,
+       "montoRecibir": 258792
+      }
+     ]
+    }
+   }
+  },
+  "1003": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 2538.6666666666665,
+      "valores": [
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       },
+       {
+        "nombre": "Comisión salida",
+        "valor": 2538.6666666666665
+       }
+      ]
+     },
+     "ganancia_liquida": 6056.888888888876,
+     "forma_pago": [
+      {
+       "monto_cuota": 1006056.8888888889,
+       "interes": 8595.555555555555,
+       "fecha_vencimiento": "2027-01-26T00:00:00.000Z"
+      }
+     ]
+    }
+   }
+  },
+  "1004": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 6125,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 6125
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 38911,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 261259,
+       "monto_cuota": 242009,
+       "interes": 19250,
+       "fecha_vencimiento": "2027-01-25",
+       "monto_recibir": 260625
+      },
+      {
+       "monto_pagar_momento": 261259,
+       "monto_cuota": 248436,
+       "interes": 12823,
+       "fecha_vencimiento": "2027-02-23",
+       "monto_recibir": 260037
+      },
+      {
+       "monto_pagar_momento": 261259,
+       "monto_cuota": 252936,
+       "interes": 8323,
+       "fecha_vencimiento": "2027-03-23",
+       "monto_recibir": 259453
+      },
+      {
+       "monto_pagar_momento": 261259,
+       "monto_cuota": 256618,
+       "interes": 4641,
+       "fecha_vencimiento": "2027-04-23",
+       "monto_recibir": 258796
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-01-25",
+       "diaEstipulados": 33,
+       "montoPagar": 261259,
+       "capital": 242009,
+       "interes": 19250,
+       "feeSalida": 634,
+       "montoRecibir": 260625
+      },
+      {
+       "noCuota": 2,
+       "fechaPago": "2027-02-23",
+       "diaEstipulados": 29,
+       "montoPagar": 261259,
+       "capital": 248436,
+       "interes": 12823,
+       "feeSalida": 1222,
+       "montoRecibir": 260037
+      },
+      {
+       "noCuota": 3,
+       "fechaPago": "2027-03-23",
+       "diaEstipulados": 28,
+       "montoPagar": 261259,
+       "capital": 252936,
+       "interes": 8323,
+       "feeSalida": 1806,
+       "montoRecibir": 259453
+      },
+      {
+       "noCuota": 4,
+       "fechaPago": "2027-04-23",
+       "diaEstipulados": 31,
+       "montoPagar": 261259,
+       "capital": 256618,
+       "interes": 4641,
+       "feeSalida": 2463,
+       "montoRecibir": 258796
+      }
+     ]
+    }
+   }
+  },
+  "1005": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 7219.333333333333,
+      "valores": [
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       },
+       {
+        "nombre": "Comisión salida",
+        "valor": 7219.333333333333
+       }
+      ]
+     },
+     "ganancia_liquida": 39670.94444444438,
+     "forma_pago": [
+      {
+       "monto_cuota": 1039670.9444444444,
+       "interes": 46890.27777777778,
+       "fecha_vencimiento": "2027-03-26T00:00:00.000Z"
+      }
+     ]
+    }
+   }
+  },
+  "1006": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 6139,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 6139
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 34697,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 260209,
+       "monto_cuota": 243321,
+       "interes": 16889,
+       "fecha_vencimiento": "2027-01-25",
+       "monto_recibir": 259591
+      },
+      {
+       "monto_pagar_momento": 260209,
+       "monto_cuota": 248229,
+       "interes": 11981,
+       "fecha_vencimiento": "2027-02-24",
+       "monto_recibir": 258988
+      },
+      {
+       "monto_pagar_momento": 260209,
+       "monto_cuota": 252696,
+       "interes": 7514,
+       "fecha_vencimiento": "2027-03-24",
+       "monto_recibir": 258405
+      },
+      {
+       "monto_pagar_momento": 260209,
+       "monto_cuota": 255755,
+       "interes": 4454,
+       "fecha_vencimiento": "2027-04-26",
+       "monto_recibir": 257713
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-01-25",
+       "diaEstipulados": 32,
+       "montoPagar": 260209,
+       "capital": 243321,
+       "interes": 16889,
+       "feeSalida": 618,
+       "montoRecibir": 259591
+      },
+      {
+       "noCuota": 2,
+       "fechaPago": "2027-02-24",
+       "diaEstipulados": 30,
+       "montoPagar": 260209,
+       "capital": 248229,
+       "interes": 11981,
+       "feeSalida": 1221,
+       "montoRecibir": 258988
+      },
+      {
+       "noCuota": 3,
+       "fechaPago": "2027-03-24",
+       "diaEstipulados": 28,
+       "montoPagar": 260209,
+       "capital": 252696,
+       "interes": 7514,
+       "feeSalida": 1804,
+       "montoRecibir": 258405
+      },
+      {
+       "noCuota": 4,
+       "fechaPago": "2027-04-26",
+       "diaEstipulados": 33,
+       "montoPagar": 260209,
+       "capital": 255755,
+       "interes": 4454,
+       "feeSalida": 2496,
+       "montoRecibir": 257713
+      }
+     ]
+    }
+   }
+  },
+  "1007": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 6153,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 6153
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 47719,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 263468,
+       "monto_cuota": 241245,
+       "interes": 22222,
+       "fecha_vencimiento": "2027-01-25",
+       "monto_recibir": 262856
+      },
+      {
+       "monto_pagar_momento": 263468,
+       "monto_cuota": 247660,
+       "interes": 15807,
+       "fecha_vencimiento": "2027-02-24",
+       "monto_recibir": 262250
+      },
+      {
+       "monto_pagar_momento": 263468,
+       "monto_cuota": 253530,
+       "interes": 9938,
+       "fecha_vencimiento": "2027-03-24",
+       "monto_recibir": 261658
+      },
+      {
+       "monto_pagar_momento": 263468,
+       "monto_cuota": 257565,
+       "interes": 5903,
+       "fecha_vencimiento": "2027-04-26",
+       "monto_recibir": 260955
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-01-25",
+       "diaEstipulados": 32,
+       "montoPagar": 263468,
+       "capital": 241245,
+       "interes": 22222,
+       "feeSalida": 612,
+       "montoRecibir": 262856
+      },
+      {
+       "noCuota": 2,
+       "fechaPago": "2027-02-24",
+       "diaEstipulados": 30,
+       "montoPagar": 263468,
+       "capital": 247660,
+       "interes": 15807,
+       "feeSalida": 1218,
+       "montoRecibir": 262250
+      },
+      {
+       "noCuota": 3,
+       "fechaPago": "2027-03-24",
+       "diaEstipulados": 28,
+       "montoPagar": 263468,
+       "capital": 253530,
+       "interes": 9938,
+       "feeSalida": 1810,
+       "montoRecibir": 261658
+      },
+      {
+       "noCuota": 4,
+       "fechaPago": "2027-04-26",
+       "diaEstipulados": 33,
+       "montoPagar": 263468,
+       "capital": 257565,
+       "interes": 5903,
+       "feeSalida": 2513,
+       "montoRecibir": 260955
+      }
+     ]
+    }
+   }
+  },
+  "1008": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 6139,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 6139
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 34697,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 260209,
+       "monto_cuota": 243321,
+       "interes": 16889,
+       "fecha_vencimiento": "2027-01-25",
+       "monto_recibir": 259591
+      },
+      {
+       "monto_pagar_momento": 260209,
+       "monto_cuota": 248229,
+       "interes": 11981,
+       "fecha_vencimiento": "2027-02-24",
+       "monto_recibir": 258988
+      },
+      {
+       "monto_pagar_momento": 260209,
+       "monto_cuota": 252696,
+       "interes": 7514,
+       "fecha_vencimiento": "2027-03-24",
+       "monto_recibir": 258405
+      },
+      {
+       "monto_pagar_momento": 260209,
+       "monto_cuota": 255755,
+       "interes": 4454,
+       "fecha_vencimiento": "2027-04-26",
+       "monto_recibir": 257713
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-01-25",
+       "diaEstipulados": 32,
+       "montoPagar": 260209,
+       "capital": 243321,
+       "interes": 16889,
+       "feeSalida": 618,
+       "montoRecibir": 259591
+      },
+      {
+       "noCuota": 2,
+       "fechaPago": "2027-02-24",
+       "diaEstipulados": 30,
+       "montoPagar": 260209,
+       "capital": 248229,
+       "interes": 11981,
+       "feeSalida": 1221,
+       "montoRecibir": 258988
+      },
+      {
+       "noCuota": 3,
+       "fechaPago": "2027-03-24",
+       "diaEstipulados": 28,
+       "montoPagar": 260209,
+       "capital": 252696,
+       "interes": 7514,
+       "feeSalida": 1804,
+       "montoRecibir": 258405
+      },
+      {
+       "noCuota": 4,
+       "fechaPago": "2027-04-26",
+       "diaEstipulados": 33,
+       "montoPagar": 260209,
+       "capital": 255755,
+       "interes": 4454,
+       "feeSalida": 2496,
+       "montoRecibir": 257713
+      }
+     ]
+    }
+   }
+  },
+  "1009": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 2777,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 2777
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 17640,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 1020417,
+       "monto_cuota": 1000000,
+       "interes": 20417,
+       "fecha_vencimiento": "2027-01-27",
+       "monto_recibir": 1017640
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-01-27",
+       "diaEstipulados": 35,
+       "montoPagar": 1020417,
+       "capital": 1000000,
+       "interes": 20417,
+       "feeSalida": 2777,
+       "montoRecibir": 1017640
+      }
+     ]
+    }
+   }
+  },
+  "1010": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 4839,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 4839
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 27355,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 1032194,
+       "monto_cuota": 1000000,
+       "interes": 32194,
+       "fecha_vencimiento": "2027-02-22",
+       "monto_recibir": 1027355
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-02-22",
+       "diaEstipulados": 61,
+       "montoPagar": 1032194,
+       "capital": 1000000,
+       "interes": 32194,
+       "feeSalida": 4839,
+       "montoRecibir": 1027355
+      }
+     ]
+    }
+   }
+  },
+  "1011": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 2935.333333333333,
+      "valores": [
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       },
+       {
+        "nombre": "Comisión salida",
+        "valor": 2935.333333333333
+       }
+      ]
+     },
+     "ganancia_liquida": 11967.44444444438,
+     "forma_pago": [
+      {
+       "monto_cuota": 1011967.4444444444,
+       "interes": 14902.777777777777,
+       "fecha_vencimiento": "2027-01-30T00:00:00.000Z"
+      }
+     ]
+    }
+   }
+  },
+  "1012": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 1507.3333333333333,
+      "valores": [
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       },
+       {
+        "nombre": "Comisión salida",
+        "valor": 1507.3333333333333
+       }
+      ]
+     },
+     "ganancia_liquida": 6293.222222222132,
+     "forma_pago": [
+      {
+       "monto_cuota": 1006293.2222222221,
+       "interes": 7800.555555555556,
+       "fecha_vencimiento": "2027-01-12T00:00:00.000Z"
+      }
+     ]
+    }
+   }
+  },
+  "1013": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 8588,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 8588
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 54558,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 177191,
+       "monto_cuota": 158525,
+       "interes": 18667,
+       "fecha_vencimiento": "2027-01-18",
+       "monto_recibir": 176789
+      },
+      {
+       "monto_pagar_momento": 177191,
+       "monto_cuota": 162466,
+       "interes": 14726,
+       "fecha_vencimiento": "2027-02-17",
+       "monto_recibir": 176392
+      },
+      {
+       "monto_pagar_momento": 177191,
+       "monto_cuota": 166101,
+       "interes": 11090,
+       "fecha_vencimiento": "2027-03-17",
+       "monto_recibir": 176005
+      },
+      {
+       "monto_pagar_momento": 177191,
+       "monto_cuota": 167318,
+       "interes": 9873,
+       "fecha_vencimiento": "2027-04-19",
+       "monto_recibir": 175558
+      },
+      {
+       "monto_pagar_momento": 177191,
+       "monto_cuota": 171547,
+       "interes": 5645,
+       "fecha_vencimiento": "2027-05-17",
+       "monto_recibir": 175136
+      },
+      {
+       "monto_pagar_momento": 177191,
+       "monto_cuota": 174044,
+       "interes": 3147,
+       "fecha_vencimiento": "2027-06-17",
+       "monto_recibir": 174678
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-01-18",
+       "diaEstipulados": 32,
+       "montoPagar": 177191,
+       "capital": 158525,
+       "interes": 18667,
+       "feeSalida": 402,
+       "montoRecibir": 176789
+      },
+      {
+       "noCuota": 2,
+       "fechaPago": "2027-02-17",
+       "diaEstipulados": 30,
+       "montoPagar": 177191,
+       "capital": 162466,
+       "interes": 14726,
+       "feeSalida": 799,
+       "montoRecibir": 176392
+      },
+      {
+       "noCuota": 3,
+       "fechaPago": "2027-03-17",
+       "diaEstipulados": 28,
+       "montoPagar": 177191,
+       "capital": 166101,
+       "interes": 11090,
+       "feeSalida": 1186,
+       "montoRecibir": 176005
+      },
+      {
+       "noCuota": 4,
+       "fechaPago": "2027-04-19",
+       "diaEstipulados": 33,
+       "montoPagar": 177191,
+       "capital": 167318,
+       "interes": 9873,
+       "feeSalida": 1633,
+       "montoRecibir": 175558
+      },
+      {
+       "noCuota": 5,
+       "fechaPago": "2027-05-17",
+       "diaEstipulados": 28,
+       "montoPagar": 177191,
+       "capital": 171547,
+       "interes": 5645,
+       "feeSalida": 2055,
+       "montoRecibir": 175136
+      },
+      {
+       "noCuota": 6,
+       "fechaPago": "2027-06-17",
+       "diaEstipulados": 31,
+       "montoPagar": 177191,
+       "capital": 174044,
+       "interes": 3147,
+       "feeSalida": 2513,
+       "montoRecibir": 174678
+      }
+     ]
+    }
+   }
+  },
+  "1014": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 3570,
+      "valores": [
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       },
+       {
+        "nombre": "Comisión salida",
+        "valor": 3570
+       }
+      ]
+     },
+     "ganancia_liquida": 12680,
+     "forma_pago": [
+      {
+       "monto_cuota": 1012680,
+       "interes": 16249.999999999998,
+       "fecha_vencimiento": "2027-02-06T00:00:00.000Z"
+      }
+     ]
+    }
+   }
+  },
+  "1015": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 8824,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 8824
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 49876,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 176450,
+       "monto_cuota": 157978,
+       "interes": 18472,
+       "fecha_vencimiento": "2027-01-25",
+       "monto_recibir": 176011
+      },
+      {
+       "monto_pagar_momento": 176450,
+       "monto_cuota": 163118,
+       "interes": 13332,
+       "fecha_vencimiento": "2027-02-24",
+       "monto_recibir": 175609
+      },
+      {
+       "monto_pagar_momento": 176450,
+       "monto_cuota": 166417,
+       "interes": 10033,
+       "fecha_vencimiento": "2027-03-24",
+       "monto_recibir": 175222
+      },
+      {
+       "monto_pagar_momento": 176450,
+       "monto_cuota": 167524,
+       "interes": 8926,
+       "fecha_vencimiento": "2027-04-26",
+       "monto_recibir": 174775
+      },
+      {
+       "monto_pagar_momento": 176450,
+       "monto_cuota": 171352,
+       "interes": 5098,
+       "fecha_vencimiento": "2027-05-24",
+       "monto_recibir": 174357
+      },
+      {
+       "monto_pagar_momento": 176450,
+       "monto_cuota": 173610,
+       "interes": 2840,
+       "fecha_vencimiento": "2027-06-24",
+       "monto_recibir": 173902
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-01-25",
+       "diaEstipulados": 35,
+       "montoPagar": 176450,
+       "capital": 157978,
+       "interes": 18472,
+       "feeSalida": 439,
+       "montoRecibir": 176011
+      },
+      {
+       "noCuota": 2,
+       "fechaPago": "2027-02-24",
+       "diaEstipulados": 30,
+       "montoPagar": 176450,
+       "capital": 163118,
+       "interes": 13332,
+       "feeSalida": 841,
+       "montoRecibir": 175609
+      },
+      {
+       "noCuota": 3,
+       "fechaPago": "2027-03-24",
+       "diaEstipulados": 28,
+       "montoPagar": 176450,
+       "capital": 166417,
+       "interes": 10033,
+       "feeSalida": 1228,
+       "montoRecibir": 175222
+      },
+      {
+       "noCuota": 4,
+       "fechaPago": "2027-04-26",
+       "diaEstipulados": 33,
+       "montoPagar": 176450,
+       "capital": 167524,
+       "interes": 8926,
+       "feeSalida": 1675,
+       "montoRecibir": 174775
+      },
+      {
+       "noCuota": 5,
+       "fechaPago": "2027-05-24",
+       "diaEstipulados": 28,
+       "montoPagar": 176450,
+       "capital": 171352,
+       "interes": 5098,
+       "feeSalida": 2093,
+       "montoRecibir": 174357
+      },
+      {
+       "noCuota": 6,
+       "fechaPago": "2027-06-24",
+       "diaEstipulados": 31,
+       "montoPagar": 176450,
+       "capital": 173610,
+       "interes": 2840,
+       "feeSalida": 2548,
+       "montoRecibir": 173902
+      }
+     ]
+    }
+   }
+  },
+  "1016": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 11081,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 11081
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 70407,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 135186,
+       "monto_cuota": 117102,
+       "interes": 18083,
+       "fecha_vencimiento": "2027-01-15",
+       "monto_recibir": 134898
+      },
+      {
+       "monto_pagar_momento": 135186,
+       "monto_cuota": 119220,
+       "interes": 15966,
+       "fecha_vencimiento": "2027-02-15",
+       "monto_recibir": 134600
+      },
+      {
+       "monto_pagar_momento": 135186,
+       "monto_cuota": 122712,
+       "interes": 12473,
+       "fecha_vencimiento": "2027-03-15",
+       "monto_recibir": 134310
+      },
+      {
+       "monto_pagar_momento": 135186,
+       "monto_cuota": 123595,
+       "interes": 11591,
+       "fecha_vencimiento": "2027-04-15",
+       "monto_recibir": 134000
+      },
+      {
+       "monto_pagar_momento": 135186,
+       "monto_cuota": 125528,
+       "interes": 9658,
+       "fecha_vencimiento": "2027-05-17",
+       "monto_recibir": 133662
+      },
+      {
+       "monto_pagar_momento": 135186,
+       "monto_cuota": 128557,
+       "interes": 6629,
+       "fecha_vencimiento": "2027-06-15",
+       "monto_recibir": 133330
+      },
+      {
+       "monto_pagar_momento": 135186,
+       "monto_cuota": 130578,
+       "interes": 4608,
+       "fecha_vencimiento": "2027-07-15",
+       "monto_recibir": 132990
+      },
+      {
+       "monto_pagar_momento": 135186,
+       "monto_cuota": 132708,
+       "interes": 2477,
+       "fecha_vencimiento": "2027-08-16",
+       "monto_recibir": 132617
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-01-15",
+       "diaEstipulados": 31,
+       "montoPagar": 135186,
+       "capital": 117102,
+       "interes": 18083,
+       "feeSalida": 288,
+       "montoRecibir": 134898
+      },
+      {
+       "noCuota": 2,
+       "fechaPago": "2027-02-15",
+       "diaEstipulados": 31,
+       "montoPagar": 135186,
+       "capital": 119220,
+       "interes": 15966,
+       "feeSalida": 586,
+       "montoRecibir": 134600
+      },
+      {
+       "noCuota": 3,
+       "fechaPago": "2027-03-15",
+       "diaEstipulados": 28,
+       "montoPagar": 135186,
+       "capital": 122712,
+       "interes": 12473,
+       "feeSalida": 876,
+       "montoRecibir": 134310
+      },
+      {
+       "noCuota": 4,
+       "fechaPago": "2027-04-15",
+       "diaEstipulados": 31,
+       "montoPagar": 135186,
+       "capital": 123595,
+       "interes": 11591,
+       "feeSalida": 1186,
+       "montoRecibir": 134000
+      },
+      {
+       "noCuota": 5,
+       "fechaPago": "2027-05-17",
+       "diaEstipulados": 32,
+       "montoPagar": 135186,
+       "capital": 125528,
+       "interes": 9658,
+       "feeSalida": 1524,
+       "montoRecibir": 133662
+      },
+      {
+       "noCuota": 6,
+       "fechaPago": "2027-06-15",
+       "diaEstipulados": 29,
+       "montoPagar": 135186,
+       "capital": 128557,
+       "interes": 6629,
+       "feeSalida": 1856,
+       "montoRecibir": 133330
+      },
+      {
+       "noCuota": 7,
+       "fechaPago": "2027-07-15",
+       "diaEstipulados": 30,
+       "montoPagar": 135186,
+       "capital": 130578,
+       "interes": 4608,
+       "feeSalida": 2196,
+       "montoRecibir": 132990
+      },
+      {
+       "noCuota": 8,
+       "fechaPago": "2027-08-16",
+       "diaEstipulados": 32,
+       "montoPagar": 135186,
+       "capital": 132708,
+       "interes": 2477,
+       "feeSalida": 2569,
+       "montoRecibir": 132617
+      }
+     ]
+    }
+   }
+  },
+  "1017": {
+   "data": {
+    "attributes": {
+     "costos": {
+      "total": 6153,
+      "valores": [
+       {
+        "nombre": "Comisión salida",
+        "valor": 6153
+       },
+       {
+        "nombre": "Comisión entrada",
+        "valor": 0
+       }
+      ]
+     },
+     "ganancia_liquida": 47719,
+     "forma_pago": [
+      {
+       "monto_pagar_momento": 263468,
+       "monto_cuota": 241245,
+       "interes": 22222,
+       "fecha_vencimiento": "2027-01-18",
+       "monto_recibir": 262856
+      },
+      {
+       "monto_pagar_momento": 263468,
+       "monto_cuota": 247660,
+       "interes": 15807,
+       "fecha_vencimiento": "2027-02-17",
+       "monto_recibir": 262250
+      },
+      {
+       "monto_pagar_momento": 263468,
+       "monto_cuota": 253530,
+       "interes": 9938,
+       "fecha_vencimiento": "2027-03-17",
+       "monto_recibir": 261658
+      },
+      {
+       "monto_pagar_momento": 263468,
+       "monto_cuota": 257565,
+       "interes": 5903,
+       "fecha_vencimiento": "2027-04-19",
+       "monto_recibir": 260955
+      }
+     ],
+     "cuotas": [
+      {
+       "noCuota": 1,
+       "fechaPago": "2027-01-18",
+       "diaEstipulados": 32,
+       "montoPagar": 263468,
+       "capital": 241245,
+       "interes": 22222,
+       "feeSalida": 612,
+       "montoRecibir": 262856
+      },
+      {
+       "noCuota": 2,
+       "fechaPago": "2027-02-17",
+       "diaEstipulados": 30,
+       "montoPagar": 263468,
+       "capital": 247660,
+       "interes": 15807,
+       "feeSalida": 1218,
+       "montoRecibir": 262250
+      },
+      {
+       "noCuota": 3,
+       "fechaPago": "2027-03-17",
+       "diaEstipulados": 28,
+       "montoPagar": 263468,
+       "capital": 253530,
+       "interes": 9938,
+       "feeSalida": 1810,
+       "montoRecibir": 261658
+      },
+      {
+       "noCuota": 4,
+       "fechaPago": "2027-04-19",
+       "diaEstipulados": 33,
+       "montoPagar": 263468,
+       "capital": 257565,
+       "interes": 5903,
+       "feeSalida": 2513,
+       "montoRecibir": 260955
+      }
+     ]
+    }
+   }
+  }
+ }
+}

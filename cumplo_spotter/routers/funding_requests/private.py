@@ -1,4 +1,4 @@
-"""Private (admin) FastAPI routes for fetching and publishing funding requests."""
+"""Private routes: endpoints that only the system calls."""
 
 from http import HTTPStatus
 from logging import getLogger
@@ -9,8 +9,7 @@ from cumplo_common.models import PrivateEvent, User
 from fastapi import APIRouter
 from fastapi.requests import Request
 
-from cumplo_spotter.business import funding_requests
-from cumplo_spotter.integrations import cumplo
+from cumplo_spotter.dependencies import Source
 
 logger = getLogger(__name__)
 
@@ -18,13 +17,13 @@ router = APIRouter(prefix="/funding-requests")
 
 
 @router.post(path="/fetch", status_code=HTTPStatus.NO_CONTENT)
-def _fetch_funding_requests(request: Request) -> None:
-    """Fetch a list of funding requests and emits an event containing them."""
+def _fetch_funding_requests(request: Request, source: Source) -> None:
+    """Fetch the available funding requests and emit an event containing them."""
     user = cast(User, request.state.user)
+    funding_requests = source.get_available()
 
-    cumplo.cache.clear()
-    available_funding_requests = funding_requests.get_available()
-    logger.info(f"Found {len(available_funding_requests)} available funding requests")
-
-    if content := [funding_request.json() for funding_request in available_funding_requests]:
+    if content := [funding_request.json() for funding_request in funding_requests]:
         CloudPubSub.publish(content=content, topic=PrivateEvent.FUNDING_REQUEST_AVAILABLE, id_user=str(user.id))
+
+    # NOTE: An alert fires when this message stops appearing
+    logger.info(f"Fetch completed with {len(content)} available funding requests")
