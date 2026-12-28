@@ -48,7 +48,7 @@ class SimulationResult(BaseModel):
         """
         Translate the installments.
 
-        Cumplo leaves them out for some products with a single payment. In that case the amount is worked out from the net
+        Cumplo leaves them out for some products with a single payment. In that case, the amount comes from the net
         returns, which already have both fees subtracted.
 
         """
