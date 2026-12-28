@@ -1,1 +1,1 @@
-from cumplo_spotter.ports.funding_request_source import FundingRequestSource, SourceError
+from cumplo_spotter.ports.funding_request_source import FundingRequestSource, Reading, SourceError

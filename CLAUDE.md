@@ -9,7 +9,8 @@ via Pub/Sub. It runs in Santiago (`southamerica-west1`) because **Cumplo answers
 - `integrations/cumplo/`: the adapter. Nothing outside it knows Cumplo's format.
   - `client.py` makes requests, `schemas/` validates answers, `dicom.py` reads descriptions, `mapper.py` builds the
     domain model, `source.py` combines them with the cache.
-- `business/` and `models/filter.py`: ranking and filters.
+- `business/`: ranking and selection. The conditions live in `cumplo_common.filters`.
+- Each fetch also publishes `funding_request.listed`, with every listed ID, for cumplo-historian.
 - `dependencies.py`: connects ports to adapters.
 
 ## Build & Run
@@ -40,7 +41,8 @@ Python 3.13, Poetry 2.4.x. Requires environment variables — copy `.env.example
 
 ## Gotchas
 - `cumplo-common` is the shared domain library. Update it with `make update-common`.
-- Take the rate from the detail (`tir`). The list's `annualRate` is a different figure.
+- Take the rate from the detail (`tir`). The list's `annualRate` is a different figure, and the one the simulator needs.
+- In the simulator, `monto_cuota` has the fees subtracted for some products and not for others. Don't use it as the payment.
 - Details are cached in memory for 10 minutes, so the service runs a single worker.
 - An unknown product is skipped and logged. Add it to `CREDIT_TYPE_BY_PRODUCT` in `mapper.py`.
 - Alerts watch these log messages: `Fetch completed`, `Source failed with` and `Skipped opportunity`.

@@ -3099,11 +3099,11 @@
        }
       ]
      },
-     "ganancia_liquida": 6056.888888888876,
+     "ganancia_liquida": 8128.0,
      "forma_pago": [
       {
-       "monto_cuota": 1006056.8888888889,
-       "interes": 8595.555555555555,
+       "monto_cuota": 1008128.0,
+       "interes": 10666.666666666666,
        "fecha_vencimiento": "2027-01-26T00:00:00.000Z"
       }
      ]
@@ -3218,11 +3218,11 @@
        }
       ]
      },
-     "ganancia_liquida": 39670.94444444438,
+     "ganancia_liquida": 43336.22222222222,
      "forma_pago": [
       {
-       "monto_cuota": 1039670.9444444444,
-       "interes": 46890.27777777778,
+       "monto_cuota": 1043336.2222222221,
+       "interes": 50555.555555555555,
        "fecha_vencimiento": "2027-03-26T00:00:00.000Z"
       }
      ]
@@ -3603,11 +3603,11 @@
        }
       ]
      },
-     "ganancia_liquida": 11967.44444444438,
+     "ganancia_liquida": 13817.444444444445,
      "forma_pago": [
       {
-       "monto_cuota": 1011967.4444444444,
-       "interes": 14902.777777777777,
+       "monto_cuota": 1013817.4444444444,
+       "interes": 16752.777777777777,
        "fecha_vencimiento": "2027-01-30T00:00:00.000Z"
       }
      ]
@@ -3630,11 +3630,11 @@
        }
       ]
      },
-     "ganancia_liquida": 6293.222222222132,
+     "ganancia_liquida": 7201.000000000001,
      "forma_pago": [
       {
-       "monto_cuota": 1006293.2222222221,
-       "interes": 7800.555555555556,
+       "monto_cuota": 1007201.0,
+       "interes": 8708.333333333334,
        "fecha_vencimiento": "2027-01-12T00:00:00.000Z"
       }
      ]
@@ -3783,11 +3783,11 @@
        }
       ]
      },
-     "ganancia_liquida": 12680,
+     "ganancia_liquida": 15180.0,
      "forma_pago": [
       {
-       "monto_cuota": 1012680,
-       "interes": 16249.999999999998,
+       "monto_cuota": 1015180.0,
+       "interes": 18750.0,
        "fecha_vencimiento": "2027-02-06T00:00:00.000Z"
       }
      ]
