@@ -20,10 +20,14 @@ router = APIRouter(prefix="/funding-requests")
 def _fetch_funding_requests(request: Request, source: Source) -> None:
     """Fetch the available funding requests and emit an event containing them."""
     user = cast(User, request.state.user)
-    funding_requests = source.get_available()
+    available, listing = source.read()
 
-    if content := [funding_request.json() for funding_request in funding_requests]:
+    if content := [funding_request.json() for funding_request in available]:
         CloudPubSub.publish(content=content, topic=PrivateEvent.FUNDING_REQUEST_AVAILABLE, id_user=str(user.id))
+
+    # NOTE: Published last, so that a problem with the history never delays an alert
+    if listing:
+        CloudPubSub.publish(content=listing.json(), topic=PrivateEvent.FUNDING_REQUEST_LISTED, id_user=str(user.id))
 
     # NOTE: An alert fires when this message stops appearing
     logger.info(f"Fetch completed with {len(content)} available funding requests")

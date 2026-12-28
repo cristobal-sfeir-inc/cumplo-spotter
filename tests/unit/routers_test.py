@@ -51,16 +51,28 @@ def push(content: object) -> dict:
 
 class TestFetch:
     def test_publishes_everything_in_one_message(self, api: TestClient, publish: MagicMock) -> None:
-        """Should emit a single event with every funding request."""
+        """Should emit a single event with every funding request, and then the listing."""
         assert api.post("/funding-requests/fetch", json=push({})).status_code == 204
-        publish.assert_called_once()
-        assert len(publish.call_args.kwargs["content"]) == 17
+        available, listed = publish.call_args_list
+        assert available.kwargs["topic"] == "funding_request.available"
+        assert len(available.kwargs["content"]) == 17
+        assert listed.kwargs["topic"] == "funding_request.listed"
+        assert sorted(listed.kwargs["content"]["open"]) == list(range(1001, 1018))
 
     def test_nothing_available(self, api: TestClient, publish: MagicMock, cumplo: FakeCumplo) -> None:
-        """Should succeed without emitting anything."""
+        """Should emit only an empty listing, so the history knows that everything is gone."""
         cumplo.vitrina["active"] = []
         assert api.post("/funding-requests/fetch", json=push({})).status_code == 204
-        publish.assert_not_called()
+        publish.assert_called_once()
+        content = publish.call_args.kwargs["content"]
+        assert (content["open"], content["funded"]) == ([], [])
+
+    def test_no_listing_with_an_unknown_id(self, api: TestClient, publish: MagicMock, cumplo: FakeCumplo) -> None:
+        """Should still offer the rest, but not claim to know everything that is listed."""
+        cumplo.vitrina["active"][0] = None
+        assert api.post("/funding-requests/fetch", json=push({})).status_code == 204
+        publish.assert_called_once()
+        assert publish.call_args.kwargs["topic"] == "funding_request.available"
 
     @pytest.mark.parametrize("status", [403, 500])
     def test_cumplo_fails(

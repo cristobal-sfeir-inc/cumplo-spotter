@@ -57,19 +57,19 @@ class OpportunityList(BaseModel):
     """
 
     opportunities: list[OpportunitySummary] = Field(...)
-    invalid: list[str] = Field(...)
+    invalid: dict[int | None, str] = Field(...)
 
     @model_validator(mode="before")
     @classmethod
     def _validate_items(cls, value: dict) -> dict:
         """Validate each item on its own."""
-        opportunities, invalid = [], []
+        opportunities, invalid = [], {}
         for item in [*value["active"], *(value.get("legacy") or [])]:
             try:
                 opportunities.append(OpportunitySummary.model_validate(item))
             except ValidationError as error:
                 id_ = item.get("operationId") if isinstance(item, dict) else None
-                invalid.append(f"{id_}: {describe_errors(error)}")
+                invalid[id_ if isinstance(id_, int) else None] = describe_errors(error)
         return {"opportunities": opportunities, "invalid": invalid}
 
 

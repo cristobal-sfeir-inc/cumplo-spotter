@@ -53,7 +53,7 @@ class CumploClient:
                 "id_operacion": summary.id,
                 "monto_simulacion": SIMULATION_AMOUNT,
                 "plazo": summary.term.value,
-                "tasa_anual": float(detail.irr),
+                "tasa_anual": float(summary.annual_rate),
                 "fecha_vencimiento": detail.due_date,
             }
         }

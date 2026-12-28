@@ -3,34 +3,10 @@
 from collections.abc import Iterable
 from logging import getLogger
 
+from cumplo_common.filters import matches
 from cumplo_common.models import FilterConfiguration, FundingRequest, User
 
-from cumplo_spotter.models.filter import (
-    CreditTypeFilter,
-    DicomFilter,
-    Filter,
-    MaximumDurationFilter,
-    MinimumAmountFilter,
-    MinimumDurationFilter,
-    MinimumInvestmentFilter,
-    MinimumIRRFilter,
-    MinimumMonthlyProfitFilter,
-    PortfolioFilter,
-)
-
 logger = getLogger(__name__)
-
-FILTERS: tuple[type[Filter], ...] = (
-    MinimumAmountFilter,
-    CreditTypeFilter,
-    MinimumInvestmentFilter,
-    MinimumIRRFilter,
-    MinimumMonthlyProfitFilter,
-    DicomFilter,
-    MinimumDurationFilter,
-    MaximumDurationFilter,
-    PortfolioFilter,
-)
 
 
 def rank(funding_requests: Iterable[FundingRequest]) -> list[FundingRequest]:
@@ -64,7 +40,6 @@ def select_promising(funding_requests: Iterable[FundingRequest], user: User) -> 
 
 def _apply(configuration: FilterConfiguration, funding_requests: list[FundingRequest]) -> list[FundingRequest]:
     """Keep the funding requests that pass every condition of a filter."""
-    filters = [filter_(configuration) for filter_ in FILTERS]
-    selected = [x for x in funding_requests if all(filter_.apply(x) for filter_ in filters)]
+    selected = [x for x in funding_requests if matches(configuration, x)]
     logger.info(f"Filter {configuration.name} selected {len(selected)} of {len(funding_requests)} funding requests")
     return selected

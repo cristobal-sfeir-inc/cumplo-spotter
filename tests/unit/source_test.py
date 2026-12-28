@@ -81,6 +81,54 @@ class TestTranslation:
         assert len(source.get_available()) == ALL
 
 
+class TestNetReturn:
+    def test_single_payment_without_upfront_fee(self, source: CumploFundingRequestSource) -> None:
+        """Should be the rate published by Cumplo, which is exact in this case."""
+        single = [x for x in source.get_available() if x.installments == 1 and not x.simulation.upfront_fee]
+        assert len({x.credit_type for x in single}) > 1
+        for x in single:
+            assert float(x.net_annual_return or 0) * 100 == pytest.approx(float(x.irr), abs=0.02)
+
+    def test_payments_add_up(self, source: CumploFundingRequestSource) -> None:
+        """Should receive the net returns on top of what was invested."""
+        for x in source.get_available():
+            received = sum(payment.amount for payment in x.simulation.installments)
+            assert received == pytest.approx(x.simulation.investment + x.simulation.net_returns, abs=x.installments)
+
+    @pytest.mark.parametrize("id_", ["1001", "1003", "1010"])
+    def test_upfront_fee(self, source: CumploFundingRequestSource, cumplo: FakeCumplo, id_: str) -> None:
+        """Should subtract the upfront fee once, whatever the shape of the answer."""
+        before = next(x for x in source.get_available() if x.id == int(id_))
+        attributes = cumplo.simulations[id_]["data"]["attributes"]
+        attributes["ganancia_liquida"] -= 5000
+        next(x for x in attributes["costos"]["valores"] if "entrada" in x["nombre"])["valor"] = 5000
+
+        after = next(x for x in CumploFundingRequestSource(cumplo.client()).get_available() if x.id == int(id_))
+        assert [x.amount for x in after.simulation.installments] == [x.amount for x in before.simulation.installments]
+        assert after.net_annual_return is not None
+        assert before.net_annual_return is not None
+        assert after.net_annual_return < before.net_annual_return
+
+
+class TestListing:
+    def test_tells_apart_what_is_listed(self, source: CumploFundingRequestSource, cumplo: FakeCumplo) -> None:
+        """Should count as open what couldn't be read, and set apart what is funded."""
+        cumplo.vitrina["active"][0]["remainingAmount"] = 0
+        cumplo.overrides["/opportunity/1002/"] = lambda _: httpx.Response(500)
+        del cumplo.vitrina["active"][2]["amount"]
+
+        available, listing = source.read()
+        assert {x.id for x in available} == set(range(1004, 1001 + ALL))
+        assert listing
+        assert listing.funded == [1001]
+        assert set(listing.open) == set(range(1002, 1001 + ALL))
+
+    def test_unknown_when_an_id_is_missing(self, source: CumploFundingRequestSource, cumplo: FakeCumplo) -> None:
+        """Should not produce a listing that looks complete but isn't."""
+        del cumplo.vitrina["active"][0]["operationId"]
+        assert source.read().listing is None
+
+
 class TestFailures:
     def test_one_failure_does_not_hide_the_rest(self, source: CumploFundingRequestSource, cumplo: FakeCumplo) -> None:
         """Should skip only the opportunities that can't be read."""

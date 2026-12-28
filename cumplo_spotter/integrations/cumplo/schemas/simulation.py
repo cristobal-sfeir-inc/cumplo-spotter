@@ -40,15 +40,16 @@ class SimulationResult(BaseModel):
             "exit_fee": exit_fee,
             "upfront_fee": upfront_fee,
             "net_returns": round(values["ganancia_liquida"]),
-            "installments": cls._format_installments(values, exit_fee or 0),
+            "installments": cls._format_installments(values, exit_fee or 0, upfront_fee or 0),
         }
 
     @staticmethod
-    def _format_installments(values: dict, exit_fee: int) -> list[dict]:
+    def _format_installments(values: dict, exit_fee: int, upfront_fee: int) -> list[dict]:
         """
         Translate the installments.
 
-        Cumplo only answers them when there is more than one payment.
+        Cumplo leaves them out for some products with a single payment. In that case the amount is worked out from the net
+        returns, which already have both fees subtracted.
 
         """
         if installments := values.get("cuotas"):
@@ -66,7 +67,7 @@ class SimulationResult(BaseModel):
         payment = values["forma_pago"][0]
         return [
             {
-                "amount": round(payment["monto_cuota"]) - exit_fee,
+                "amount": SIMULATION_AMOUNT + round(values["ganancia_liquida"]) + upfront_fee,
                 "capital": SIMULATION_AMOUNT,
                 "exit_fee": exit_fee,
                 "interest": round(payment["interes"]),
