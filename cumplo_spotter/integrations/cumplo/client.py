@@ -27,6 +27,11 @@ TIMEOUT = httpx.Timeout(10, connect=5)
 DEFAULT_WAIT = wait_random_exponential(multiplier=0.5, max=3)
 
 
+def identify(name: str, key: str) -> dict[str, str]:
+    """Build the headers that tell Cumplo who is asking."""
+    return {"User-Agent": name} | ({"X-Client-Key": key} if key else {})
+
+
 class CumploClient:
     """Client for the public endpoints of Cumplo's API."""
 
