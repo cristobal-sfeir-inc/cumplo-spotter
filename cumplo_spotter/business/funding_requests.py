@@ -10,8 +10,9 @@ logger = getLogger(__name__)
 
 
 def rank(funding_requests: Iterable[FundingRequest]) -> list[FundingRequest]:
-    """Sort funding requests by monthly profit rate, best first."""
-    return sorted(funding_requests, key=lambda x: x.monthly_profit_rate, reverse=True)
+    """Sort funding requests by net return, best first and those that don't have one last."""
+    # NOTE: By the yearly return, because the monthly one is rounded and would tie more often
+    return sorted(funding_requests, key=lambda x: (x.net_annual_return is None, -(x.net_annual_return or 0)))
 
 
 def select_promising(funding_requests: Iterable[FundingRequest], user: User) -> list[FundingRequest]:
