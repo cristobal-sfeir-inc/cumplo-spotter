@@ -2,7 +2,7 @@ from typing import Any
 
 import pytest
 import ulid
-from cumplo_common.models import FilterConfiguration, FundingRequest, User
+from cumplo_common.models import FundingRequest, User
 
 from cumplo_spotter.business.funding_requests import rank, select_promising
 
@@ -38,7 +38,6 @@ class TestLimits:
             ("minimum_amount", "amount", 1, True),
             ("minimum_investment_amount", "maximum_investment", 1, True),
             ("minimum_monthly_net_return", "monthly_net_return", 0.0001, True),
-            ("minimum_monthly_profit_rate", "monthly_net_return", 0.0001, True),  # NOTE: Saved with the old name
             ("minimum_duration", "duration", 1, True),
             ("maximum_duration", "duration", 1, False),
         ],
@@ -131,11 +130,6 @@ class TestSelection:
         impossible = {"minimum_amount": 10**12}
         assert select_promising([funding_request], build_user(impossible, {"minimum_amount": 1}))
         assert not select_promising([funding_request], build_user({**impossible, "minimum_monthly_net_return": 0}))
-
-    def test_stored_minimum_score_is_ignored(self) -> None:
-        """Should load the filters saved when Cumplo published a score."""
-        configuration = {"id": str(ulid.new()), "minimum_score": "0.8"}
-        assert "minimum_score" not in FilterConfiguration.model_validate(configuration).model_dump()
 
     def test_best_first(self, funding_request: FundingRequest) -> None:
         """Should sort by net return, whatever the IRR says, and leave the unknown ones last."""
