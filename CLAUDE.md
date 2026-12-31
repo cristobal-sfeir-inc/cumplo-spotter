@@ -28,6 +28,10 @@ Python 3.13, Poetry 2.4.x. Requires environment variables — copy `.env.example
 
 `.github/workflows/ci.yml` runs `make lint` and the tests on every PR.
 
+## What is ordered automatically
+Before alerting, `integrations/investor.py` asks cumplo-investor what it orders by itself, and that is left out. Without an
+answer in 3 seconds, or without `INVESTOR_URL`, everything is alerted.
+
 ## Git Workflow
 - Branch prefixes: `feat/`, `fix/`, `chore/`, `ci/`. Conventional-commit subjects.
 - `master` is protected: every change needs a **PR + code-owner review** (`@cnsfeir-reviewer`).

@@ -10,7 +10,7 @@ from cumplo_common.integrations.cloud_pubsub import CloudPubSub
 from cumplo_common.models import User
 from fastapi.testclient import TestClient
 
-from cumplo_spotter.dependencies import get_source
+from cumplo_spotter.dependencies import get_held_finder, get_source
 from cumplo_spotter.integrations.cumplo import CumploFundingRequestSource
 from cumplo_spotter.main import app
 from tests.conftest import FakeCumplo
@@ -98,6 +98,17 @@ class TestFilter:
         assert api.post("/funding-requests/filter", json=push(available)).status_code == 204
         assert {call.args[0]["id"] for call in publish.call_args_list} == expected
         assert expected
+
+    def test_leaves_out_what_is_ordered(self, api: TestClient, publish: MagicMock) -> None:
+        """Should ask about everything, and not alert about what is ordered automatically."""
+        finder = MagicMock()
+        app.dependency_overrides[get_held_finder] = lambda: finder
+        available = api.get("/funding-requests", headers=HEADERS).json()
+        promising = [x["id"] for x in api.get("/funding-requests/promising", headers=HEADERS).json()]
+        finder.find.return_value = {promising[0], 5}
+        api.post("/funding-requests/filter", json=push(available))
+        assert [call.args[0]["id"] for call in publish.call_args_list] == promising[1:]
+        assert len(finder.find.call_args.args[1]) == len(available)
 
     def test_same_result_as_the_public_route(self, api: TestClient, publish: MagicMock) -> None:
         """Should alert exactly what the user sees as promising."""
