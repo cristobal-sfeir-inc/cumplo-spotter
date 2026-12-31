@@ -37,8 +37,8 @@ class TestLimits:
         [
             ("minimum_amount", "amount", 1, True),
             ("minimum_investment_amount", "maximum_investment", 1, True),
-            ("minimum_irr", "irr", 0.01, True),
-            ("minimum_monthly_profit_rate", "monthly_profit_rate", 0.0001, True),
+            ("minimum_monthly_net_return", "monthly_net_return", 0.0001, True),
+            ("minimum_monthly_profit_rate", "monthly_net_return", 0.0001, True),  # NOTE: Saved with the old name
             ("minimum_duration", "duration", 1, True),
             ("maximum_duration", "duration", 1, False),
         ],
@@ -130,7 +130,7 @@ class TestSelection:
         """Should combine filters with OR, and the conditions of each one with AND."""
         impossible = {"minimum_amount": 10**12}
         assert select_promising([funding_request], build_user(impossible, {"minimum_amount": 1}))
-        assert not select_promising([funding_request], build_user({**impossible, "minimum_irr": 0}))
+        assert not select_promising([funding_request], build_user({**impossible, "minimum_monthly_net_return": 0}))
 
     def test_stored_minimum_score_is_ignored(self) -> None:
         """Should load the filters saved when Cumplo published a score."""
@@ -138,7 +138,13 @@ class TestSelection:
         assert "minimum_score" not in FilterConfiguration.model_validate(configuration).model_dump()
 
     def test_best_first(self, funding_request: FundingRequest) -> None:
-        """Should sort by monthly profit."""
+        """Should sort by net return, whatever the IRR says, and leave the unknown ones last."""
         data = funding_request.model_dump()
-        worse, better = (FundingRequest.model_validate({**data, "id": x, "irr": x}) for x in (1, 50))
-        assert [x.id for x in rank([worse, better])] == [50, 1]
+
+        def build(id_: int, irr: int, profit: int | None) -> FundingRequest:
+            payment = {**data["simulation"]["installments"][-1], "amount": 1_000_000 + (profit or 0)}
+            simulation = {**data["simulation"], "installments": [] if profit is None else [payment]}
+            return FundingRequest.model_validate({**data, "id": id_, "irr": irr, "simulation": simulation})
+
+        ranked = rank([build(1, 90, None), build(2, 50, 10_000), build(3, 10, 90_000), build(4, 60, -50_000)])
+        assert [x.id for x in ranked] == [3, 2, 4, 1]

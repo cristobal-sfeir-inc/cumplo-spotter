@@ -13,7 +13,7 @@ uvicorn = "^0.23.1"
 python-dotenv = "^1.0.0"
 google-cloud-logging = "^3.5.0"
 httpx = "^0.26.0"
-cumplo-common = { version = "^2.2.0", source = "cumplo-pypi" }
+cumplo-common = { version = "^2.4.0", source = "cumplo-pypi" }
 cachetools = "^5.5.0"
 tenacity = "^9.0.0"
 
